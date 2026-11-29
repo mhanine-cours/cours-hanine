@@ -719,6 +719,125 @@ Partie entière : X + 1 = 1·(X−2) + 3 ⟹ <b>E = 1</b> et F = 1 + ${fr('3','X
   {q:'Pour un pôle simple a de P/Q, le coefficient de 1/(X−a) est…',o:['P(a)/Q(a)','P(a)/Q\'(a)','P\'(a)/Q(a)'],a:1,w:'c = lim (X−a)F(X) = P(a)/Q\'(a).'}
  ]
 });
+/* ================= CHAPITRE « STRUCTURES ALGÉBRIQUES » (placé en tête) ================= */
+CH.push({
+ id:9, title:'Structures algébriques', short:'Structures algébriques',
+ sum:'Lois de composition interne et externe, groupes, anneaux, corps, premiers pas vers les espaces vectoriels',
+ cours:`
+<h2>Chapitre 9 — Structures algébriques</h2>
+<h3>1. Loi de composition interne (L.C.I.)</h3>
+${DEF(`Une <b>loi de composition interne</b> (L.C.I.) sur un ensemble <i>E</i> est une application de <i>E</i> × <i>E</i> dans <i>E</i> : à tout couple (x,y) d'éléments de <i>E</i> elle associe un élément x ∗ y <u>de <i>E</i></u>.<br>
+Une partie A de <i>E</i> est <b>stable</b> pour ∗ si ∀x,y ∈ A, x ∗ y ∈ A ; ∗ induit alors une L.C.I. sur A.`)}
+${box('Exemples','<ol><li>L\'addition + et la multiplication × usuelles sont des L.C.I. sur ℕ, ℤ, ℚ, ℝ et ℂ.</li><li>Sur 𝓕(E,E) (applications de <i>E</i> dans <i>E</i>), la composition ∘ est une L.C.I. : (f ∘ g)(x) = f(g(x)).</li><li>L\'intersection ∩ et la réunion ∪ sont des L.C.I. sur 𝓟(E) (ensemble des parties de <i>E</i>).</li><li><b>Contre-exemple</b> : la soustraction sur ℕ n\'est pas une L.C.I. (1 − 2 = −1 ∉ ℕ), mais c\'en est une sur ℤ.</li></ol>','r')}
+${METH(`Pour montrer que ∗ est une L.C.I. sur <i>E</i>, on prend x, y ∈ <i>E</i> quelconques et on vérifie que <b>x ∗ y ∈ E</b> (ex. : que le résultat reste dans l'intervalle, est bien défini, est positif…).`)}
+<h3>2. Propriétés d'une L.C.I.</h3>
+${DEF(`Soit <i>E</i> muni d'une L.C.I. ∗.<br>
+• <b>Associative</b> : ∀x,y,z ∈ E, (x ∗ y) ∗ z = x ∗ (y ∗ z).<br>
+• <b>Commutative</b> : ∀x,y ∈ E, x ∗ y = y ∗ x.<br>
+• <b>Élément neutre</b> : ∃e ∈ E, ∀x ∈ E, x ∗ e = e ∗ x = x.<br>
+• <b>Symétrique</b> (si e existe) : x' est un symétrique de x si x ∗ x' = x' ∗ x = e ; on dit alors que x est <b>symétrisable</b>.<br>
+• Avec une 2ᵉ loi T : T est <b>distributive</b> par rapport à ∗ si x T (y ∗ z) = (x T y) ∗ (x T z) et (y ∗ z) T x = (y T x) ∗ (z T x).`)}
+${PROP(`• Si ∗ admet un élément neutre, il est <b>unique</b> (si e, e' sont neutres : e = e ∗ e' = e').<br>
+• Si ∗ est associative, le symétrique d'un élément symétrisable est <b>unique</b> et (x ∗ y)' = y' ∗ x'.<br>
+• En notation additive : neutre 0 et symétrique −x (« opposé ») ; en notation multiplicative : neutre 1 et symétrique x⁻¹ (« inverse »).`)}
+<h3>3. Groupes</h3>
+${DEF(`Un ensemble <i>G</i> muni d'une L.C.I. ∗ est un <b>groupe</b> (G,∗) si :<br>
+① ∗ est <b>associative</b> ;<br>
+② il existe un <b>élément neutre</b> e ∈ G ;<br>
+③ tout élément possède un <b>symétrique</b> : ∀x ∈ G, ∃x' ∈ G, x ∗ x' = x' ∗ x = e.<br>
+Si de plus ∗ est <b>commutative</b>, le groupe est dit <b>commutatif</b> (ou <b>abélien</b>).`)}
+${box('Exemples','• (ℤ,+), (ℚ,+), (ℝ,+) et (ℂ,+) sont des groupes abéliens.<br>• (ℚ*,×), (ℝ*,×) et (ℂ*,×) sont des groupes abéliens.<br>• (ℕ,+) et (ℤ*,×) ne sont <b>pas</b> des groupes : 1 n\'a pas d\'opposé dans ℕ, 2 n\'a pas d\'inverse dans ℤ*.<br>• (𝓕(E,E),∘) n\'est pas un groupe ; l\'ensemble des bijections de <i>E</i> muni de ∘ en est un (non commutatif en général).','r')}
+${METH(`<b>Montrer que (G,∗) est un groupe</b> : ① L.C.I. ② associativité (calcul de (x∗y)∗z et de x∗(y∗z)) ③ recherche du neutre (résoudre x ∗ e = x) ④ recherche du symétrique (résoudre x ∗ x' = e et vérifier que x' ∈ G) ⑤ commutativité si on veut un groupe abélien.<br>
+<b>Pour montrer que ce n'est pas un groupe</b> : exhiber un élément qui contredit l'un des axiomes (pas de neutre, ou un élément sans symétrique).`)}
+${PROP(`<b>Sous-groupe.</b> Une partie H d'un groupe (G,∗) est un sous-groupe ssi H ≠ ∅ et ∀x,y ∈ H, x ∗ y' ∈ H (y' symétrique de y). Ex. : (ℤ,+) est un sous-groupe de (ℝ,+).`)}
+<h3>4. Anneaux et corps</h3>
+${DEF(`Un <b>anneau</b> est un triplet (A, +, ×) où A est muni de deux L.C.I. telles que :<br>
+① (A,+) est un <b>groupe commutatif</b> d'élément neutre 0<sub>A</sub> ;<br>
+② × est <b>associative</b> et <b>distributive</b> par rapport à + ;<br>
+③ × admet un <b>élément neutre</b> 1<sub>A</sub> ≠ 0<sub>A</sub>.<br>
+Si × est commutative, l'anneau est dit <b>commutatif</b>.<br>
+(Dans le cours, les deux lois sont parfois notées abstraitement ∗ et T.)`)}
+${DEF(`Un <b>corps</b> est un anneau <b>commutatif</b> (A,+,×) dans lequel tout élément non nul x ≠ 0<sub>A</sub> possède un symétrique pour × (un <b>inverse</b>).`)}
+${box('Exemples','• (ℤ,+,·), (ℚ,+,·), (ℝ,+,·) et (ℂ,+,·) sont des anneaux commutatifs ; ℚ, ℝ et ℂ sont des <b>corps</b>, mais pas ℤ (2 n\'est pas inversible dans ℤ).<br>• L\'ensemble ℝ[X] des polynômes et l\'ensemble ℤ/nℤ (calcul modulo n) sont des anneaux ; ℤ/nℤ est un corps ssi n est premier.<br>• L\'ensemble ℳ₂(ℝ) des matrices 2×2 est un anneau <b>non commutatif</b>.','r')}
+${PROP(`Dans un anneau : 0·x = x·0 = 0 ; (−x)·y = −(xy) ; (−x)(−y) = xy. Dans un anneau commutatif on dispose du binôme de Newton et des identités remarquables. Un corps n'a pas de <b>diviseurs de zéro</b> : xy = 0 ⟹ x = 0 ou y = 0.`)}
+<h3>5. Loi de composition externe, vers les espaces vectoriels</h3>
+${DEF(`Dans la suite du cours, 𝕂 désigne ℝ ou ℂ. Une <b>loi de composition externe</b> sur <i>E</i> à coefficients dans 𝕂 est une application<br>
+<b>· : 𝕂 × E → E , (λ, x) ↦ λ·x</b>.<br>
+Exemple : sur 𝒜([0,1],ℝ), l'ensemble des applications de [0,1] dans ℝ : loi interne (f+g)(x) = f(x) + g(x) et loi externe (λ·f)(x) = λ f(x), ∀λ ∈ ℝ.`)}
+${DEF(`Un <b>𝕂-espace vectoriel</b> est un ensemble <i>E</i> muni d'une loi interne + et d'une loi externe · telles que (<i>E</i>,+) soit un <b>groupe commutatif</b> et que, pour tous λ, μ ∈ 𝕂 et x, y ∈ E :<br>
+λ(x+y) = λx + λy ; (λ+μ)x = λx + μx ; λ(μx) = (λμ)x ; 1·x = x.<br>
+Un <b>sous-espace vectoriel</b> F de <i>E</i> est une partie non vide stable par combinaisons linéaires : ∀x,y ∈ F, ∀λ,μ ∈ 𝕂, λx + μy ∈ F.`)}
+${REM(`Exemples d'espaces vectoriels : ℝⁿ, ℂⁿ, ℝ[X], 𝒜([0,1],ℝ), ℳ<sub>n</sub>(ℝ). C'est la structure sur laquelle repose le chapitre suivant (espace vectoriel euclidien).`)}
+`,
+ exos:[
+ {t:'Lois internes ou non ?',l:'Facile',
+  q:`Dire si les lois suivantes sont des L.C.I. : (a) la soustraction sur ℕ puis sur ℤ ; (b) la division sur ℤ* puis sur ℚ* ; (c) x ∗ y = x<sup>y</sup> sur ℕ* ; pour (c), étudier aussi commutativité, associativité et élément neutre.`,
+  sol:`<b>(a)</b> Sur ℕ : 1 − 2 = −1 ∉ ℕ, donc ce n'est <b>pas</b> une L.C.I. Sur ℤ : la différence de deux entiers est un entier : <b>c'est une L.C.I.</b><br>
+<b>(b)</b> Sur ℤ* : 1/2 ∉ ℤ*, <b>pas</b> une L.C.I. Sur ℚ* : le quotient de deux rationnels non nuls est un rationnel non nul : <b>L.C.I.</b><br>
+<b>(c)</b> x<sup>y</sup> est un entier ≥ 1 : c'est une L.C.I. sur ℕ*.<br>
+• <u>Non commutative</u> : 2<sup>3</sup> = 8 ≠ 9 = 3<sup>2</sup>.<br>
+• <u>Non associative</u> : (2 ∗ 3) ∗ 2 = 8<sup>2</sup> = 64 alors que 2 ∗ (3 ∗ 2) = 2<sup>9</sup> = 512.<br>
+• <u>Pas d'élément neutre</u> : x ∗ 1 = x pour tout x (1 est neutre à droite), mais 1 ∗ x = 1 ≠ x pour x ≥ 2 : 1 n'est pas neutre à gauche.`},
+ {t:'La loi x ∗ y = x + y − xy sur [0,1]',l:'Moyen',
+  q:`Sur E = [0,1], on définit x ∗ y = x + y − xy.<br>1) Vérifier que ∗ est une L.C.I. dans E.<br>2) ∗ est-elle associative ? commutative ? Admet-elle un élément neutre ?<br>3) Quels éléments sont symétrisables ? (E,∗) est-il un groupe ?`,
+  sol:`<b>1)</b> Remarquons que <b>1 − x ∗ y = 1 − x − y + xy = (1−x)(1−y)</b>. Pour x,y ∈ [0,1], (1−x)(1−y) ∈ [0,1], donc x ∗ y = 1 − (1−x)(1−y) ∈ [0,1] : c'est une L.C.I.<br>
+<b>2)</b> <u>Commutative</u> : x + y − xy = y + x − yx ✓.<br>
+<u>Associative</u> : 1 − (x∗y)∗z = (1 − x∗y)(1 − z) = (1−x)(1−y)(1−z), expression symétrique ; de même 1 − x∗(y∗z) = (1−x)(1−y)(1−z). Les deux membres sont égaux ✓.<br>
+<u>Neutre</u> : x ∗ 0 = x + 0 − 0 = x et, par commutativité, 0 ∗ x = x : <b>e = 0</b> ∈ E ✓.<br>
+<b>3)</b> x ∗ x' = 0 ⟺ (1−x)(1−x') = 1. Or 0 ≤ 1−x ≤ 1 et 0 ≤ 1−x' ≤ 1 ; un produit de deux nombres de [0,1] vaut 1 seulement si les deux valent 1, donc x = x' = 0. Seul <b>0</b> est symétrisable : <b>(E,∗) n'est pas un groupe</b> (par exemple 1/2 n'a pas de symétrique : 1/2 ∗ x' = 1/2 + x'/2 ≥ 1/2 ≠ 0).`},
+ {t:'La loi ⊥ : x ⊥ y = ln(eˣ + eʸ − 1) sur ℝ₊',l:'Moyen',
+  q:`On considère la loi ⊥ définie sur ℝ₊ par : ∀(x,y) ∈ (ℝ₊)², x ⊥ y = ln(eˣ + eʸ − 1).<br>1) Montrer que ⊥ est une L.C.I. dans ℝ₊.<br>2) Montrer que ⊥ est commutative et associative.<br>3) Montrer que ⊥ admet un élément neutre.<br>4) Déterminer les éléments symétrisables dans (ℝ₊,⊥).`,
+  sol:`<b>1)</b> Pour x,y ≥ 0 : eˣ ≥ 1 et eʸ ≥ 1, donc eˣ + eʸ − 1 ≥ 1 > 0 : le logarithme est bien défini et ln(eˣ+eʸ−1) ≥ ln 1 = 0. Donc x ⊥ y ∈ ℝ₊ ✓.<br>
+<b>2)</b> Clé : <b>e<sup>x ⊥ y</sup> = eˣ + eʸ − 1</b>.<br>
+<u>Commutative</u> : eˣ + eʸ − 1 = eʸ + eˣ − 1 ✓.<br>
+<u>Associative</u> : e<sup>(x⊥y)⊥z</sup> = e<sup>x⊥y</sup> + eᶻ − 1 = (eˣ + eʸ − 1) + eᶻ − 1 = eˣ + eʸ + eᶻ − 2. De même e<sup>x⊥(y⊥z)</sup> = eˣ + (eʸ + eᶻ − 1) − 1 = eˣ + eʸ + eᶻ − 2. Comme exp est injective, (x⊥y)⊥z = x⊥(y⊥z) ✓.<br>
+<b>3)</b> x ⊥ e = x ⟺ eˣ + eᵉ − 1 = eˣ ⟺ eᵉ = 1 ⟺ e = 0, et 0 ∈ ℝ₊. Par commutativité 0 ⊥ x = x : <b>0 est l'élément neutre</b>.<br>
+<b>4)</b> x ⊥ x' = 0 ⟺ eˣ + e<sup>x'</sup> − 1 = 1 ⟺ e<sup>x'</sup> = 2 − eˣ. Comme x' ≥ 0, e<sup>x'</sup> ≥ 1, donc 2 − eˣ ≥ 1, soit eˣ ≤ 1, ce qui avec x ≥ 0 force x = 0 (et alors x' = 0). <b>Seul 0 est symétrisable</b> : (ℝ₊,⊥) n'est pas un groupe.`},
+ {t:'Un groupe abélien : x ∗ y = x + y − 1',l:'Facile',
+  q:`Sur ℝ, on définit x ∗ y = x + y − 1. Montrer que (ℝ,∗) est un groupe abélien.`,
+  sol:`① <u>L.C.I.</u> : x + y − 1 ∈ ℝ ✓.<br>
+② <u>Associative</u> : (x∗y)∗z = (x+y−1) + z − 1 = x + y + z − 2 et x∗(y∗z) = x + (y+z−1) − 1 = x + y + z − 2 ✓.<br>
+③ <u>Neutre</u> : x ∗ e = x ⟺ x + e − 1 = x ⟺ e = 1 ; et 1 ∗ x = x ✓ : <b>e = 1</b>.<br>
+④ <u>Symétrique</u> : x ∗ x' = 1 ⟺ x + x' − 1 = 1 ⟺ <b>x' = 2 − x</b> ∈ ℝ ✓ (vérif. : x ∗ (2−x) = 2 − 1 = 1).<br>
+⑤ <u>Commutative</u> : x + y − 1 = y + x − 1 ✓.<br>
+Donc (ℝ,∗) est un groupe abélien. (Ce groupe est « le même » que (ℝ,+) translaté : x ↦ x − 1 transforme ∗ en +.)`},
+ {t:'Un groupe sur ]−1,1[',l:'Difficile',
+  q:`Sur G = ]−1,1[, on pose x ∗ y = ${fr('x + y','1 + xy')}. Montrer que (G,∗) est un groupe abélien.`,
+  sol:`<b>L.C.I.</b> Pour x,y ∈ ]−1,1[ : |xy| < 1 donc 1 + xy > 0 et x ∗ y est bien défini. De plus<br>
+(1 + xy)² − (x + y)² = 1 + x²y² − x² − y² = (1−x²)(1−y²) &gt; 0, donc |x + y| &lt; 1 + xy, c.-à-d. |x ∗ y| &lt; 1 ✓.<br>
+<b>Commutative</b> : évident.<br>
+<b>Associative</b> : (x∗y)∗z = ${fr('(x+y)/(1+xy) + z','1 + z(x+y)/(1+xy)')} = ${fr('x + y + z + xyz','1 + xy + xz + yz')} (on multiplie haut et bas par 1+xy). Cette expression est symétrique en x,y,z : x∗(y∗z) = (y∗z)∗x donne la même expression ✓.<br>
+<b>Neutre</b> : x ∗ 0 = x : e = 0 ∈ G ✓.<br>
+<b>Symétrique</b> : x ∗ (−x) = ${fr('0','1 − x²')} = 0 et −x ∈ G ✓.<br>
+Donc (G,∗) est un groupe abélien. (C'est la loi d'addition des vitesses relativistes, ou de tanh : th(a+b) = ${fr('th a + th b','1 + th a·th b')}.)`},
+ {t:'Un anneau qui n\'est pas un corps',l:'Moyen',
+  q:`Sur A = ℝ², on définit (a,b) + (c,d) = (a+c, b+d) et (a,b) × (c,d) = (ac, bd). Montrer que (A,+,×) est un anneau commutatif. Est-ce un corps ?`,
+  sol:`<b>(A,+) groupe commutatif</b> : l'addition est celle de ℝ composante par composante, donc associative, commutative, de neutre 0<sub>A</sub> = (0,0), et (a,b) a pour opposé (−a,−b).<br>
+<b>× associative, commutative, distributive</b> : elles se vérifient composante par composante, car ce sont des propriétés de ℝ. Par exemple (a,b)·[(c,d)+(e,f)] = (a(c+e), b(d+f)) = (ac+ae, bd+bf) = (a,b)(c,d) + (a,b)(e,f).<br>
+<b>Neutre pour ×</b> : 1<sub>A</sub> = (1,1) ≠ (0,0), car (a,b)(1,1) = (a,b).<br>
+Donc A est un anneau commutatif.<br>
+<b>Ce n'est pas un corps</b> : (1,0) ≠ 0<sub>A</sub> mais (1,0)×(x,y) = (x,0) ≠ (1,1) pour tout (x,y) : (1,0) n'a pas d'inverse. D'ailleurs (1,0)×(0,1) = (0,0) : A possède des diviseurs de zéro, ce qui est impossible dans un corps.`},
+ {t:'Un corps : ℚ(√2)',l:'Difficile',
+  q:`Soit K = {a + b√2 ; a,b ∈ ℚ}. Montrer que K est stable par + et ×, que (K,+,×) est un corps (on admettra que (ℝ,+,×) en est un).`,
+  sol:`<b>Stabilité.</b> (a+b√2) + (c+d√2) = (a+c) + (b+d)√2 ∈ K et (a+b√2)(c+d√2) = (ac + 2bd) + (ad + bc)√2 ∈ K. De plus 0 = 0+0√2 ∈ K, 1 = 1+0√2 ∈ K et l'opposé −a − b√2 ∈ K.<br>
+<b>Structure.</b> K ⊂ ℝ, donc l'associativité, la commutativité et la distributivité sont héritées de ℝ : (K,+,×) est un anneau commutatif (sous-anneau de ℝ).<br>
+<b>Inverse.</b> Soit x = a + b√2 ≠ 0. Alors a² − 2b² ≠ 0 : sinon, si b ≠ 0, √2 = ±a/b serait rationnel (faux) ; et si b = 0 on aurait a = 0, donc x = 0. Ainsi<br>
+${fr('1','a + b√2')} = ${fr('a − b√2','a² − 2b²')} = ${fr('a','a² − 2b²')} − ${fr('b','a² − 2b²')}√2 ∈ K.<br>
+Tout élément non nul de K est inversible dans K : <b>K est un corps</b>.`},
+ {t:'Espace vectoriel des fonctions',l:'Moyen',
+  q:`Soit 𝒜 = 𝒜([0,1],ℝ) muni de (f+g)(x) = f(x)+g(x) et (λ·f)(x) = λf(x).<br>1) Vérifier que (𝒜,+) est un groupe commutatif.<br>2) Vérifier les quatre axiomes de la loi externe.<br>3) Montrer que F = {f ∈ 𝒜 ; f(0) = 0} est un sous-espace vectoriel de 𝒜.`,
+  sol:`<b>1)</b> + est une L.C.I. (somme de deux fonctions : une fonction), associative et commutative car l'addition l'est dans ℝ, de neutre la fonction nulle 0 (0 + f = f) ; l'opposé de f est −f : (f + (−f))(x) = 0. ✓<br>
+<b>2)</b> Pour λ,μ ∈ ℝ et f,g ∈ 𝒜, pour tout x ∈ [0,1] : [λ(f+g)](x) = λ(f(x)+g(x)) = λf(x) + λg(x) ; [(λ+μ)f](x) = λf(x) + μf(x) ; [λ(μf)](x) = λ(μf(x)) = (λμ)f(x) ; (1·f)(x) = f(x). ✓ Donc 𝒜 est un ℝ-espace vectoriel.<br>
+<b>3)</b> F ≠ ∅ car la fonction nulle est dans F. Si f,g ∈ F et λ,μ ∈ ℝ : (λf + μg)(0) = λf(0) + μg(0) = λ·0 + μ·0 = 0, donc λf + μg ∈ F. <b>F est un sous-espace vectoriel</b>. (En revanche {f ; f(0) = 1} n'en est pas un : la fonction nulle n'y est pas.)`}
+ ],
+ quiz:[
+  {q:'La soustraction sur ℕ est-elle une loi de composition interne ?',o:['Oui','Non, car 1 − 2 ∉ ℕ','Oui, mais non associative'],a:1,w:'Une L.C.I. doit rester dans l\'ensemble : 1 − 2 = −1 n\'est pas un entier naturel. Sur ℤ, c\'en est une.'},
+  {q:'(ℕ,+) est-il un groupe ?',o:['Oui','Non : les éléments non nuls n\'ont pas d\'opposé dans ℕ','Non : + n\'est pas associative'],a:1,w:'Il y a un neutre (0) et l\'associativité, mais 1 n\'a pas de symétrique dans ℕ.'},
+  {q:'Lequel de ces anneaux est un corps ?',o:['ℤ','ℚ','ℝ[X]'],a:1,w:'Dans ℚ tout élément non nul a un inverse ; 2 n\'est pas inversible dans ℤ, X ne l\'est pas dans ℝ[X].'},
+  {q:'L\'application (λ,x) ↦ λ·x de 𝕂 × E dans E est une loi de composition…',o:['interne','externe','associative'],a:1,w:'Le premier argument vient de 𝕂, pas de E : c\'est une loi externe.'},
+  {q:'Dans un groupe (G,∗), le neutre est…',o:['unique','non unique en général','toujours égal à 0'],a:0,w:'Si e et e\' sont neutres, e = e ∗ e\' = e\'.'}
+ ]
+});
 /* ================= UTILITAIRES NUMÉRIQUES ================= */
 function ev(s){
   let t=String(s).trim().replace(/,/g,'.').replace(/π/g,'pi').replace(/√/g,'sqrt').replace(/−/g,'-');
@@ -1341,7 +1460,88 @@ TOOLS[8]=function(root){
     return h;
   });
 };
+/* ---------- Chapitre « Structures algébriques » (outil n° 9) ---------- */
+function mkLaw(expr,n){
+  const t=String(expr).trim();if(!t)return null;
+  const rest=t.replace(/\b(x|y|n|min|max|abs|mod)\b/g,'');
+  if(!/^[0-9+\-*/%().,\s]*$/.test(rest))throw new Error('Expression non autorisée. Utilisez x, y, n, + − * / % ( ), min(), max(), abs(), mod(a,b).');
+  let fn;try{fn=Function('x','y','n','min','max','abs','mod','"use strict";return ('+t+')')}catch(e){throw new Error('Expression incorrecte : '+t)}
+  const mod=(a,b)=>((a%b)+b)%b;
+  return(x,y)=>fn(x,y,n,Math.min,Math.max,Math.abs,mod);
+}
+function lawTable(f,n){return Array.from({length:n},(_,x)=>Array.from({length:n},(_,y)=>f(x,y)))}
+const okv=(v,n)=>Number.isInteger(v)&&v>=0&&v<n;
+function analyseLaw(T,n){
+  const E=[...Array(n).keys()];
+  const res={lci:T.every(r=>r.every(v=>okv(v,n)))};
+  if(!res.lci)return res;
+  res.comm=E.every(x=>E.every(y=>T[x][y]===T[y][x]));
+  let bad=null;
+  for(const x of E){for(const y of E){for(const z of E){if(T[T[x][y]][z]!==T[x][T[y][z]]){bad=[x,y,z];break}}if(bad)break}if(bad)break}
+  res.assoc=!bad;res.bad=bad;
+  res.neutre=E.find(e=>E.every(x=>T[x][e]===x&&T[e][x]===x));
+  if(res.neutre!==undefined){res.sym=E.map(x=>E.filter(s=>T[x][s]===res.neutre&&T[s][x]===res.neutre));res.allSym=res.sym.every(a=>a.length>0)}
+  return res;
+}
+function cayley(T,n,name){
+  let h=`<div style="overflow-x:auto"><table style="border-collapse:collapse;font-family:Consolas,monospace;margin:6px 0"><tr><th style="padding:2px 8px;border:1px solid #cfd8e4;background:#e3f2f8">${name}</th>`;
+  for(let y=0;y<n;y++)h+=`<th style="padding:2px 8px;border:1px solid #cfd8e4;background:#e3f2f8">${y}</th>`;
+  h+='</tr>';
+  for(let x=0;x<n;x++){h+=`<tr><th style="padding:2px 8px;border:1px solid #cfd8e4;background:#e3f2f8">${x}</th>`;
+    for(let y=0;y<n;y++){const v=T[x][y];h+=`<td style="padding:2px 8px;border:1px solid #cfd8e4;text-align:center;${okv(v,n)?'':'background:#fbdcd8;color:#b3261e;font-weight:700'}">${Number.isInteger(v)?v:+Number(v).toFixed(3)}</td>`}h+='</tr>'}
+  return h+'</table></div>';
+}
+const yn=b=>b?'<span class="ok">✔ oui</span>':'<span class="err">✘ non</span>';
+TOOLS[9]=function(root){
+  const P={
+   a:[5,'mod(x+y,n)','mod(x*y,n)','ℤ/5ℤ : addition et multiplication (corps)'],
+   b:[6,'mod(x+y,n)','mod(x*y,n)','ℤ/6ℤ : addition et multiplication (anneau, pas un corps)'],
+   c:[7,'mod(x+y,n)','','ℤ/7ℤ muni de l\'addition (groupe cyclique)'],
+   d:[6,'mod(x-y,n)','','soustraction modulo n (pas associative)'],
+   e:[6,'max(x,y)','','max(x,y) (pas de symétriques)'],
+   f:[6,'abs(x-y)','','|x − y| (pas associative)'],
+   g:[4,'x+y','','x + y sur {0,…,3} (pas une L.C.I.)'],
+   h:[6,'mod(x*y,n)','','multiplication modulo 6 (pas un groupe)']
+  };
+  const d=card(root,'🧪 Testeur de structure algébrique sur un ensemble fini {0, 1, …, n−1}',`
+   <p class="hint">Définissez une loi ∗ (et, si vous voulez tester un anneau, une 2ᵉ loi T) par une formule en <b>x</b> et <b>y</b>. Fonctions admises : mod(a,b), min, max, abs, et l'entier n. Exemple : mod(x+y,n).</p>
+   <div class="row"><label>Préréglage<select class="pre">${Object.entries(P).map(([k,v])=>`<option value="${k}">${v[3]}</option>`).join('')}</select></label>${I('n (2 à 12)','n','5',60)}</div>
+   <div class="row">${I('x ∗ y =','l1','mod(x+y,n)',260)}${I('x T y = (facultatif)','l2','mod(x*y,n)',260)}</div>`,'Analyser');
+  const setP=k=>{const v=P[k];d.querySelector('.n').value=v[0];d.querySelector('.l1').value=v[1];d.querySelector('.l2').value=v[2]};
+  d.querySelector('.pre').addEventListener('change',e=>{setP(e.target.value);d.querySelector('.go').click()});
+  run(d,d=>{
+    const n=Math.round(num(d,'.n'));if(n<2||n>12)throw new Error('Choisissez n entre 2 et 12.');
+    const f=mkLaw(val(d,'.l1'),n),g=mkLaw(val(d,'.l2'),n);
+    if(!f)throw new Error('Entrez la formule de la loi ∗.');
+    const T=lawTable(f,n),A=analyseLaw(T,n);
+    let h=`<b>Table de la loi ∗</b> (ligne x, colonne y) :${cayley(T,n,'∗')}`;
+    if(!A.lci)return h+'<span class="err">✘ ∗ n\'est pas une loi de composition interne : certains résultats sortent de {0,…,'+(n-1)+'} (cases rouges).</span>';
+    h+=`<p>L.C.I. : ${yn(true)}<br>Commutative : ${yn(A.comm)}<br>Associative : ${A.assoc?yn(true):yn(false)+` <span class="hint">(contre-exemple : (${A.bad[0]}∗${A.bad[1]})∗${A.bad[2]} = ${T[T[A.bad[0]][A.bad[1]]][A.bad[2]]} ≠ ${A.bad[0]}∗(${A.bad[1]}∗${A.bad[2]}) = ${T[A.bad[0]][T[A.bad[1]][A.bad[2]]]})</span>`}<br>`;
+    h+=`Élément neutre : ${A.neutre!==undefined?'<span class="ok">✔ e = '+A.neutre+'</span>':yn(false)}<br>`;
+    if(A.neutre!==undefined)h+=`Symétriques : ${A.sym.map((s,x)=>x+(s.length?' → '+s.join(', '):' → <span class="err">aucun</span>')).join(' ; ')}<br>`;
+    const grp=A.assoc&&A.neutre!==undefined&&A.allSym;
+    h+=`</p><p><b>Conclusion :</b> ${grp?`<span class="ok">(E,∗) est un groupe${A.comm?' abélien':' (non commutatif)'}.</span>`:'<span class="err">(E,∗) n\'est pas un groupe</span>'}${!grp&&A.assoc&&A.neutre!==undefined?' (certains éléments n\'ont pas de symétrique)':!grp&&!A.assoc?' (∗ n\'est pas associative)':!grp&&A.neutre===undefined?' (pas d\'élément neutre)':''}.</p>`;
+    if(g){
+      const U=lawTable(g,n);h+=`<hr><b>Table de la loi T</b> :${cayley(U,n,'T')}`;
+      const B=analyseLaw(U,n);
+      if(!B.lci)return h+'<span class="err">✘ T n\'est pas une L.C.I. sur cet ensemble.</span>';
+      const E=[...Array(n).keys()];
+      const dist=E.every(x=>E.every(y=>E.every(z=>U[x][T[y][z]]===T[U[x][y]][U[x][z]]&&U[T[y][z]][x]===T[U[y][x]][U[z][x]])));
+      const zero=A.neutre,one=B.neutre;
+      h+=`<p>T associative : ${yn(B.assoc)}<br>T commutative : ${yn(B.comm)}<br>T distributive par rapport à ∗ : ${yn(dist)}<br>T admet un neutre 1 : ${one!==undefined?'<span class="ok">✔ 1 = '+one+'</span>':yn(false)}</p>`;
+      const ring=grp&&A.comm&&B.assoc&&dist&&one!==undefined&&one!==zero;
+      let field=false;
+      if(ring&&B.comm){field=E.filter(x=>x!==zero).every(x=>E.some(y=>U[x][y]===one&&U[y][x]===one))}
+      h+=`<p><b>Conclusion :</b> ${ring?`<span class="ok">(E,∗,T) est un anneau${B.comm?' commutatif':' non commutatif'}${field?' et même un <b>corps</b>':' (pas un corps'+(B.comm?' : certains éléments non nuls n\'ont pas d\'inverse pour T)':')')}.</span>`:'<span class="err">(E,∗,T) n\'est pas un anneau</span> (il manque une des conditions ci-dessus ou (E,∗) n\'est pas un groupe commutatif).'}</p>`;
+      if(ring&&!field&&B.comm){const nz=E.filter(x=>x!==zero&&!E.some(y=>U[x][y]===one));h+=`<p class="hint">Éléments non nuls sans inverse : ${nz.join(', ')}.</p>`}
+    }
+    return h;
+  });
+};
 /* ================= APPLICATION ================= */
+/* Le chapitre « Structures algébriques » passe en tête ; renumérotation des chapitres */
+CH.unshift(CH.pop());
+CH.forEach((c,i)=>{c.tool=c.id;c.id=i+1;c.cours=c.cours.replace(/<h2>Chapitre \d+ — /,'<h2>Chapitre '+c.id+' — ')});
 const LS={
   get(k,def){try{const v=localStorage.getItem(k);return v?JSON.parse(v):def}catch(e){return def}},
   set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
@@ -1392,7 +1592,7 @@ function showChapter(id,tab){
   else if(tab==='exos')renderExos(pane,c);
   else if(tab==='outils'){
     pane.innerHTML=`<h2>Outils interactifs — Chapitre ${id}</h2><p class="hint">Modifiez les données puis cliquez sur « Calculer » (ou appuyez sur Entrée). Servez-vous-en pour <b>vérifier</b> vos exercices, pas pour les remplacer.</p><div id="tools"></div>`;
-    TOOLS[id]($('#tools'));
+    TOOLS[c.tool]($('#tools'));
   }else renderQuiz(pane,c);
 }
 function renderExos(pane,c){
