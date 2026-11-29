@@ -53,6 +53,7 @@ main{flex:1;min-width:0;padding:18px 20px 60px}
 .mat{display:inline-block;vertical-align:middle;border-left:2px solid currentColor;border-right:2px solid currentColor;border-radius:6px;padding:0 3px;margin:0 3px}
 .mat table{border-collapse:collapse}
 .mat td{padding:1px 7px;text-align:center}
+.vf{position:relative;display:inline-block;font-style:italic;padding-right:.1em}.vf i{position:absolute;left:.28em;top:-.58em;font-size:.7em;font-style:normal;line-height:1}
 .v{font-weight:700;font-style:italic}
 .ex{border:1px solid var(--bd);border-radius:12px;margin:14px 0;overflow:hidden}
 .ex .q{padding:12px 16px;background:#fafbfd}
@@ -453,8 +454,8 @@ CH.push({
  cours:`
 <h2>Chapitre 5 — Applications affines dans le plan ℝ² et dans l'espace ℝ³</h2>
 <h3>1. Applications affines</h3>
-${DEF(`Une application f : ℝⁿ → ℝⁿ est <b>affine</b> s'il existe une application linéaire f⃗ (sa <b>partie linéaire</b>) telle que f(M) = f(O) + f⃗(OM) pour tout M. En coordonnées :<br>
-<b>X' = A·X + b</b> où A est la matrice de f⃗ et b = f(O).<br>
+${DEF(`Une application f : ℝⁿ → ℝⁿ est <b>affine</b> s'il existe une application linéaire <span class="vf">f<i>→</i></span> (sa <b>partie linéaire</b>) telle que f(M) = f(O) + <span class="vf">f<i>→</i></span>(OM) pour tout M. En coordonnées :<br>
+<b>X' = A·X + b</b> où A est la matrice de <span class="vf">f<i>→</i></span> et b = f(O).<br>
 f est bijective ⟺ det A ≠ 0.`)}
 ${PROP(`• <b>Composition</b> : (A₂,b₂)∘(A₁,b₁) = (A₂A₁ , A₂b₁ + b₂). La composée de deux applications affines est affine et sa partie linéaire est le produit des parties linéaires.<br>
 • Une application affine conserve les barycentres, l'alignement, le parallélisme, les rapports de mesures algébriques sur une droite.<br>
@@ -468,10 +469,10 @@ ${PROP(`• Composée de deux translations : translation (de vecteur u+v).<br>
 • Composée h(Ω,k)∘h(Ω',k') : homothétie de rapport kk' si kk' ≠ 1 ; <b>translation</b> si kk' = 1.<br>
 • L'ensemble des translations et homothéties est un groupe (« groupe des homothéties-translations »).`)}
 <h3>3. Isométries</h3>
-${DEF(`Une <b>isométrie</b> (ou déplacement au sens large) conserve les distances : f affine avec f⃗ automorphisme orthogonal (ᵗAA = I). Si det A = +1 : <b>déplacement</b> ; si det A = −1 : <b>antidéplacement</b>.`)}
+${DEF(`Une <b>isométrie</b> (ou déplacement au sens large) conserve les distances : f affine avec <span class="vf">f<i>→</i></span> automorphisme orthogonal (ᵗAA = I). Si det A = +1 : <b>déplacement</b> ; si det A = −1 : <b>antidéplacement</b>.`)}
 ${PROP(`<b>Classification dans le plan.</b> Soit f = (A,b) une isométrie du plan.<br>
 • det A = 1, A = I : <b>translation</b> de vecteur b. A ≠ I : <b>rotation</b> d'angle θ (cos θ = a₁₁, sin θ = a₂₁), de centre Ω solution de (I−A)Ω = b.<br>
-• det A = −1 : <b>réflexion</b> (symétrie orthogonale par rapport à une droite) si b est orthogonal à l'axe de f⃗, sinon <b>symétrie glissée</b> (réflexion suivie d'une translation parallèle à l'axe, de vecteur b∥).<br>
+• det A = −1 : <b>réflexion</b> (symétrie orthogonale par rapport à une droite) si b est orthogonal à l'axe de <span class="vf">f<i>→</i></span>, sinon <b>symétrie glissée</b> (réflexion suivie d'une translation parallèle à l'axe, de vecteur b∥).<br>
 <b>Dans l'espace</b> : les déplacements sont les translations, rotations (axe), <b>vis</b> (rotation + translation le long de l'axe) ; les antidéplacements sont les réflexions, symétries glissées, rotations-réflexions (dont la symétrie centrale).`)}
 ${METH(`<b>Identifier une isométrie du plan</b> X' = AX + b : ① vérifier ᵗAA = I ; ② calculer det A ; ③ chercher les points fixes en résolvant (I−A)X = b ; ④ conclure (rotation → centre et angle ; pas de point fixe → translation ou symétrie glissée).`)}
 `,
@@ -521,18 +522,18 @@ CH.push({
 <h2>Chapitre 6 — Le corps ℂ des nombres complexes</h2>
 <h3>1. Opérations arithmétiques</h3>
 ${DEF(`ℂ = {a + ib ; a,b ∈ ℝ} avec <b>i² = −1</b>. On note a = Re z (partie réelle), b = Im z (partie imaginaire). ℂ s'identifie au plan : z = a+ib ↔ point M(a,b) d'<b>affixe</b> z.<br>
-(a+ib) + (c+id) = (a+c) + i(b+d) ; (a+ib)(c+id) = (ac−bd) + i(ad+bc) ; <b>inverse</b> : ${fr('1','z')} = ${fr('z̄','|z|²')}.<br>
+(a+ib) + (c+id) = (a+c) + i(b+d) ; (a+ib)(c+id) = (ac−bd) + i(ad+bc) ; <b>inverse</b> : ${fr('1','z')} = ${fr('<span class="ov">z</span>','|z|²')}.<br>
 ℂ est un <b>corps</b> commutatif ; les puissances de i : i² = −1, i³ = −i, i⁴ = 1.`)}
 <h3>2. Conjugaison et module</h3>
-${DEF(`<b>Conjugué</b> : z̄ = a − ib. <b>Module</b> : |z| = ${rt('a²+b²')} = ${rt('z z̄')}.`)}
-${PROP(`• z + z̄ = 2 Re z, z − z̄ = 2i Im z ; z ∈ ℝ ⟺ z = z̄ ; z ∈ iℝ ⟺ z = −z̄.<br>
-• conj(z+w) = z̄ + w̄ ; conj(zw) = z̄ w̄ ; conj(z/w) = z̄ / w̄.<br>
+${DEF(`<b>Conjugué</b> : <span class="ov">z</span> = a − ib. <b>Module</b> : |z| = ${rt('a²+b²')} = ${rt('z <span class="ov">z</span>')}.`)}
+${PROP(`• z + <span class="ov">z</span> = 2 Re z, z − <span class="ov">z</span> = 2i Im z ; z ∈ ℝ ⟺ z = <span class="ov">z</span> ; z ∈ iℝ ⟺ z = −<span class="ov">z</span>.<br>
+• conj(z+w) = <span class="ov">z</span> + <span class="ov">w</span> ; conj(zw) = <span class="ov">z</span> <span class="ov">w</span> ; conj(z/w) = <span class="ov">z</span> / <span class="ov">w</span>.<br>
 • |zw| = |z||w| ; |z/w| = |z|/|w| ; |z+w| ≤ |z| + |w| ; |z| = 0 ⟺ z = 0.<br>
 • Distance : AB = |b − a| (a, b affixes de A, B).`)}
 <h3>3. Forme trigonométrique, exponentielle complexe</h3>
 ${DEF(`Tout z ≠ 0 s'écrit z = r(cos θ + i sin θ) = <b>r e<sup>iθ</sup></b> avec r = |z| et θ = arg z (modulo 2π) ; <b>formule d'Euler</b> : e<sup>iθ</sup> = cos θ + i sin θ, donc cos θ = ${fr('e<sup>iθ</sup>+e<sup>−iθ</sup>','2')}, sin θ = ${fr('e<sup>iθ</sup>−e<sup>−iθ</sup>','2i')}.<br>
 <b>Exponentielle complexe</b> : e<sup>x+iy</sup> = e<sup>x</sup>(cos y + i sin y).`)}
-${PROP(`• arg(zw) = arg z + arg w ; arg(z/w) = arg z − arg w ; arg z̄ = −arg z (mod 2π).<br>
+${PROP(`• arg(zw) = arg z + arg w ; arg(z/w) = arg z − arg w ; arg <span class="ov">z</span> = −arg z (mod 2π).<br>
 • <b>Moivre</b> : (cos θ + i sin θ)ⁿ = cos nθ + i sin nθ.<br>
 • e<sup>z+w</sup> = e<sup>z</sup>e<sup>w</sup> ; |e<sup>z</sup>| = e<sup>Re z</sup> ; e<sup>z</sup> ≠ 0 ; e<sup>z</sup> = 1 ⟺ z ∈ 2iπℤ ; e<sup>z</sup> est 2iπ-périodique.<br>
 • Résolution de e<sup>z</sup> = w (w ≠ 0) : z = ln|w| + i(arg w + 2kπ), k ∈ ℤ.`)}
@@ -544,7 +545,7 @@ ${PROP(`• <b>Racines n-ièmes de l'unité</b> : zⁿ = 1 ⟺ z = ω<sub>k</sub
 <h3>5. Nombres complexes et géométrie : similitudes</h3>
 ${PROP(`• (A,B,C) alignés ⟺ ${fr('c−a','b−a')} ∈ ℝ ; AB ⟂ AC ⟺ ${fr('c−a','b−a')} ∈ iℝ. L'angle (AB→,AC→) est arg ${fr('c−a','b−a')}.<br>
 • <b>Similitude directe</b> z ↦ <b>az + b</b> (a ≠ 0) : a = 1 : translation de vecteur b ; a ≠ 1 : possède un unique point fixe (<b>centre</b>) ω = ${fr('b','1−a')}, de <b>rapport</b> |a| et d'<b>angle</b> arg a ; si |a| = 1 c'est une rotation, si a ∈ ℝ c'est une homothétie.<br>
-• <b>Similitude indirecte</b> z ↦ a z̄ + b : composée d'une réflexion et d'une similitude directe ; les isométries correspondent à |a| = 1.`)}
+• <b>Similitude indirecte</b> z ↦ a <span class="ov">z</span> + b : composée d'une réflexion et d'une similitude directe ; les isométries correspondent à |a| = 1.`)}
 `,
  exos:[
  {t:'Calculs dans ℂ',l:'Facile',
@@ -569,7 +570,7 @@ Primitive : ∫cos³θ dθ = ${fr('sin 3θ','12')} + ${fr('3 sin θ','4')} + C.`
  {t:'Racines cubiques de l\'unité',l:'Moyen',
   q:`Soit j = e<sup>2iπ/3</sup> = −${fr('1','2')} + i${fr(rt('3'),'2')}.<br>1) Montrer que j³ = 1 et 1 + j + j² = 0.<br>2) Calculer (1+j)³ et 1/j.<br>3) Montrer que les points d'affixes 1, j, j² forment un triangle équilatéral.`,
   sol:`<b>1)</b> j³ = e<sup>2iπ</sup> = 1. Comme j ≠ 1 : j³−1 = (j−1)(j²+j+1) = 0 ⟹ <b>1 + j + j² = 0</b>.<br>
-<b>2)</b> 1 + j = −j², donc (1+j)³ = −j⁶ = −(j³)² = <b>−1</b>. 1/j = j² = j̄ = <b>−${fr('1','2')} − i${fr(rt('3'),'2')}</b> (car |j| = 1).<br>
+<b>2)</b> 1 + j = −j², donc (1+j)³ = −j⁶ = −(j³)² = <b>−1</b>. 1/j = j² = <span class="ov">j</span> = <b>−${fr('1','2')} − i${fr(rt('3'),'2')}</b> (car |j| = 1).<br>
 <b>3)</b> |j − 1|, |j² − j|, |1 − j²| : j² − j = j(j − 1) donc |j²−j| = |j−1| ; 1 − j² = −j²(j−1)·… (1−j²)=j³−j² = j²(j−1) donc |1−j²| = |j−1|. Les trois côtés ont même longueur (${rt('3')}) : triangle équilatéral inscrit dans le cercle unité.`},
  {t:'Similitude directe',l:'Moyen',
   q:`Soit f : z ↦ (1+i)z + 2 − i.<br>1) Déterminer la nature de f et ses éléments caractéristiques.<br>2) Déterminer la similitude directe g telle que g(0) = 1 et g(1) = i.`,
@@ -577,7 +578,7 @@ Primitive : ∫cos³θ dθ = ${fr('sin 3θ','12')} + ${fr('3 sin θ','4')} + C.`
 <b>2)</b> g(z) = az + b : g(0) = b = 1 ; g(1) = a + 1 = i ⟹ a = i − 1 = ${rt('2')}e<sup>3iπ/4</sup>. <b>g(z) = (i−1)z + 1</b> ; rapport ${rt('2')}, angle 3π/4, centre ${fr('1','2−i')} = ${fr('2+i','5')}.`}
  ],
  quiz:[
-  {q:'Pour tout complexe z, z·z̄ vaut…',o:['|z|²','|z|','Re(z)²'],a:0,w:'z z̄ = a² + b² = |z|².'},
+  {q:'Pour tout complexe z, z·<span class="ov">z</span> vaut…',o:['|z|²','|z|','Re(z)²'],a:0,w:'z <span class="ov">z</span> = a² + b² = |z|².'},
   {q:'e^{iπ} =',o:['1','−1','i'],a:1,w:'cos π + i sin π = −1 (identité d\'Euler).'},
   {q:'Combien l\'équation zⁿ = 1 a-t-elle de solutions dans ℂ ?',o:['1','2','n'],a:2,w:'Les n racines n-ièmes de l\'unité e^{2ikπ/n}, k = 0..n−1.'},
   {q:'La similitude z ↦ az + b, a ≠ 1, a pour centre…',o:['b','b/(1−a)','b/(1+a)'],a:1,w:'Point fixe : ω = aω + b ⟹ ω = b/(1−a).'}
@@ -607,7 +608,7 @@ Elle donne le développement de P en puissances de (X−a) (obtenu aussi par div
 ${DEF(`Un polynôme de degré ≥ 1 est <b>irréductible</b> s'il n'est pas produit de deux polynômes de degré ≥ 1.`)}
 ${PROP(`• <b>Théorème de d'Alembert–Gauss</b> : tout polynôme non constant de ℂ[X] a au moins une racine dans ℂ. Donc <b>les irréductibles de ℂ[X] sont les polynômes de degré 1</b> et tout P de degré n s'écrit P = aₙ ∏ (X − z<sub>k</sub>)<sup>m<sub>k</sub></sup> (Σm<sub>k</sub> = n).<br>
 • <b>Les irréductibles de ℝ[X]</b> sont les polynômes de degré 1 et ceux de degré 2 à discriminant Δ < 0. Tout P de ℝ[X] se factorise en produit de polynômes de degré 1 et de trinômes sans racine réelle.<br>
-• Si P ∈ ℝ[X] et z ∈ ℂ est racine de multiplicité m, alors z̄ l'est aussi, et (X−z)(X−z̄) = X² − 2Re(z)X + |z|².`)}
+• Si P ∈ ℝ[X] et z ∈ ℂ est racine de multiplicité m, alors <span class="ov">z</span> l'est aussi, et (X−z)(X−<span class="ov">z</span>) = X² − 2Re(z)X + |z|².`)}
 ${METH(`<b>Factoriser un polynôme</b> : ① chercher une racine évidente (±1, ±2, 0…) ; ② diviser (Horner) ; ③ recommencer ; ④ pour les trinômes sans racine réelle, passer par ℂ ou utiliser des identités remarquables (ex. X⁴+1 = (X²+1)² − 2X²). <b>PGCD</b> : algorithme d'Euclide (divisions successives).`)}
 `,
  exos:[
@@ -1236,8 +1237,8 @@ TOOLS[6]=function(root){
     const s=rs.reduce((a,z)=>cadd(a,z),[0,0]);
     return h+`<span class="hint">Somme des racines = ${fmtC(s,1e-9)} (nulle pour n ≥ 2). Elles forment un polygone régulier à ${n} côtés.</span>`;
   });
-  d=card(root,'🔁 Similitude complexe z ↦ az + b (ou a·z̄ + b)',`
-   <div class="row"><label>Type<select class="ty"><option value="d">directe : z ↦ az + b</option><option value="i">indirecte : z ↦ a·z̄ + b</option></select></label>${I('a','a','1+i',100)}${I('b','b','2-i',100)}${I('z₀','z0','1',100)}</div>`);
+  d=card(root,'🔁 Similitude complexe z ↦ az + b (ou z ↦ a·conj(z) + b)',`
+   <div class="row"><label>Type<select class="ty"><option value="d">directe : z ↦ az + b</option><option value="i">indirecte : z ↦ a·conj(z) + b</option></select></label>${I('a','a','1+i',100)}${I('b','b','2-i',100)}${I('z₀','z0','1',100)}</div>`);
   run(d,d=>{
     const a=parseC(val(d,'.a')),b=parseC(val(d,'.b')),z0=parseC(val(d,'.z0')),ind=val(d,'.ty')==='i';
     if(cabs(a)<1e-12)throw new Error('a doit être non nul.');
