@@ -17,6 +17,7 @@ const RUBRIQUES = ["Cours", "Diapositives", "Travaux pratiques corrigés", "Etud
 /* Les annonces : la plus récente en premier.
    lien (facultatif) : page ouverte quand on clique sur l'annonce. */
 const ANNONCES = [
+  { jour:"29", mois:"nov", lien:"algebre.html", titre:"Nouveau : Algèbre", texte:"Le logiciel du cours d'algèbre pour la Licence Digitalisation (S1) : cours en 8 chapitres, exercices corrigés, outils de calcul interactifs et QCM, directement dans le navigateur." },
   { jour:"20", mois:"nov", lien:"recherche-operationnelle.html", titre:"Nouveau : Recherche Opérationnelle et Optimisation", texte:"Le logiciel du module pour la Licence Digitalisation (S3) : cours, TD corrigés, TP interactifs (simplexe pas à pas, dualité, gradient, KKT, graphes et flots) et quiz, directement dans le navigateur." },
   { jour:"19", mois:"nov", lien:"python.html", titre:"Nouveau : Programmation Python 1", texte:"Apprenez Python chapitre par chapitre : cours, exemples à exécuter, exercices corrigés automatiquement, quiz et espace « Mon programme », directement dans le navigateur (Licence Digitalisation, S1)." },
   { jour:"17", mois:"nov", lien:"electronique.html", titre:"Nouveau : Electronique numérique", texte:"Le logiciel du module pour la Licence Digitalisation (S1) : numération, Karnaugh, circuits combinatoires, bascules, registres et compteurs, avec exercices corrigés et guides de TP." },
