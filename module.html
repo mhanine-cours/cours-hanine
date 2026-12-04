@@ -73,7 +73,7 @@ $('content').innerHTML=`
     ${byRub.map(([r,l])=>`<div class="group"><h3 class="gt">${esc(r)}</h3><div class="courses">${l.map(d=>`
      <article class="course"><div class="course-head"><div><h3>${esc(d.titre)}</h3></div><span class="level">${d.pages?d.pages+' p.':'PDF'}</span></div>
      <p>${esc(d.desc||'')}</p><div class="meta"><span>${esc(d.formation)}</span></div>
-     <div class="res"><a href="${esc(d.fichier)}" target="_blank" rel="noopener"><span class="fmt">PDF</span>Ouvrir le document</a></div></article>`).join('')}</div></div>`).join('')}
+     <div class="res">${d.livre?`<a href="${esc(d.livre)}"><span class="fmt">LIVRE</span>Feuilleter en ligne</a>`:''}<a href="${esc(d.fichier)}" target="_blank" rel="noopener"><span class="fmt">PDF</span>Ouvrir le document</a></div></article>`).join('')}</div></div>`).join('')}
    </section>
   </div>
   <aside class="stack">

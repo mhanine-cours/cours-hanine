@@ -53,4 +53,5 @@ Espace enseignants protégé par mot de passe
     python3 outils/proteger.py dechiffrer enseignants.html /tmp/enseignants.html
     python3 outils/proteger.py chiffrer  /tmp/enseignants.html enseignants.html
   Ne jamais déposer la version déchiffrée sur GitHub.
+- tableur-avance.html : support « Tableur avancé » en livre à feuilleter (images et texte dans feuilleter/).
 - menu.js : bouton « Menu » commun à toutes les pages (téléphone).

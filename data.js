@@ -5,7 +5,7 @@
 
 const SITE = {
   annee:   "Année universitaire 2026 – 2027",
-  maj:     "14/11/2026",
+  maj:     "04/12/2026",
   email:   "m.hanine@umi.ac.ma",
   lieu:    "Département Sciences appliquées et technologies numériques.",
   permanence: "Permanence : sur rendez-vous par e-mail."
@@ -17,6 +17,7 @@ const RUBRIQUES = ["Cours", "Diapositives", "Travaux pratiques corrigés", "Etud
 /* Les annonces : la plus récente en premier.
    lien (facultatif) : page ouverte quand on clique sur l'annonce. */
 const ANNONCES = [
+  { jour:"4", mois:"déc", lien:"tableur-avance.html", titre:"Nouveau : Tableur avancé, le livre à feuilleter", texte:"Le support du module Tableur avancé et outils d'aide à la décision (Licence d'Excellence IAG, S5) à feuilleter en ligne, avec sommaire, recherche et téléchargement en PDF." },
   { jour:"29", mois:"nov", lien:"algebre.html", titre:"Nouveau : Algèbre", texte:"Le logiciel du cours d'algèbre pour la Licence Digitalisation (S1) : cours en 9 chapitres, exercices corrigés, outils de calcul interactifs et QCM, directement dans le navigateur." },
   { jour:"20", mois:"nov", lien:"recherche-operationnelle.html", titre:"Nouveau : Recherche Opérationnelle et Optimisation", texte:"Le logiciel du module pour la Licence Digitalisation (S3) : cours, TD corrigés, TP interactifs (simplexe pas à pas, dualité, gradient, KKT, graphes et flots) et quiz, directement dans le navigateur." },
   { jour:"19", mois:"nov", lien:"python.html", titre:"Nouveau : Programmation Python 1", texte:"Apprenez Python chapitre par chapitre : cours, exemples à exécuter, exercices corrigés automatiquement, quiz et espace « Mon programme », directement dans le navigateur (Licence Digitalisation, S1)." },
@@ -49,6 +50,9 @@ const DOCUMENTS = [
    titre:"Oscilloscope SEFRAM 5062DC / 5064DC – User manual (EN)", pages:110, fichier:"documents/manuel-sefram-5062dc-5064dc-en.pdf",
    desc:"Manuel d'utilisation de la série SEFRAM 5X6X : face avant, mesures automatiques, déclenchement, acquisition, interfaces." },
  // ---------- Cours ----------
+ { rubrique:"Cours", niveau:"Licence", mid:"tableur", module:"Tableur avancé et outils d'aide à la décision", formation:"Licence d'Excellence Informatique appliquée à la gestion (S5)",
+   titre:"Support du module – livre à feuilleter", pages:93, fichier:"documents/tableur-avance-aide-decision-iag-s5.pdf", livre:"tableur-avance.html",
+   desc:"Dix chapitres, des références aux tableaux croisés dynamiques et aux tests d'audit, avec exercices et corrigés. Année universitaire 2026-2027." },
  { rubrique:"Cours", niveau:"Licence", mid:"c", module:"Programmation en langage C", formation:"Licence Digitalisation – tronc commun Informatique appliquée",
    titre:"Support de cours avec exemples corrigés", pages:58, fichier:"documents/langage-c-digitalisation-polycopie.pdf",
    desc:"Architecture de l'ordinateur, numération, puis bases du langage C : variables, opérateurs, entrées-sorties, structures de contrôle." },
@@ -101,6 +105,11 @@ const DOCUMENTS = [
 /* Les modules : une page par module (module.html?m=identifiant).
    - id : identifiant court, repris dans le champ mid des documents */
 const MODULES = [
+ { id:"tableur", titre:"Tableur avancé et outils d'aide à la décision", niveau:"Licence", formation:"Licence d'Excellence Informatique appliquée à la gestion (S5)",
+   intro:"Ce module met Excel au service de la finance, de la stratégie et de l'audit : collecter, fiabiliser, analyser et restituer les données.",
+   objectifs:["Construire des formules fiables avec les bonnes références","Traduire des règles de gestion et de contrôle en fonctions logiques","Analyser des données par critères et rapprocher plusieurs sources","Nettoyer et fiabiliser des données extraites d'un système d'information","Exploiter les dates pour contrôler délais, échéances et cut-off","Produire des synthèses (formules dynamiques, TCD) et mettre en évidence les anomalies"],
+   prerequis:"Usage courant d'un ordinateur.",
+   programme:["Prise en main du classeur","Formules et fonctions de calcul","Fonctions logiques","Calculs conditionnels","Recherche et référence","Texte et nettoyage des données","Dates et heures","Formules matricielles dynamiques","Mise en forme et contrôle des données","Synthèse et tests d'audit"] },
  { id:"c", titre:"Programmation en langage C", niveau:"Licence", formation:"Licence Digitalisation – tronc commun Informatique appliquée (S1-S2) · Licence d'Excellence Informatique appliquée à la gestion (S5)",
    intro:"Ce module apprend à analyser un problème, à concevoir un algorithme et à le traduire en programme C correct et lisible.",
    objectifs:["Comprendre l'architecture d'un ordinateur et la représentation des données (binaire, hexadécimal, IEEE 754, ASCII)","Ecrire, compiler et exécuter un programme C","Utiliser variables, types, opérateurs et conversions","Lire et afficher des données avec scanf et printf","Construire des programmes avec les structures de contrôle"],

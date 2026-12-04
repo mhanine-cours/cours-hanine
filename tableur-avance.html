@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tableur avancé et outils d'aide à la décision – Livre à feuilleter – Pr. Hanine</title>
+<meta name="description" content="Le support du module Tableur avancé et outils d'aide à la décision (Licence d'Excellence IAG, S5) à feuilleter en ligne.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="feuilleter/livre.css">
+</head>
+<body class="lecture">
+<header class="bar">
+  <a class="back" href="module.html?m=tableur" aria-label="Retour à la page du module">←<span> Module</span></a>
+  <img src="images/logo-fs-errachidia.svg" alt="Faculté des Sciences Errachidia" class="blogo">
+  <div class="titre"><strong>Tableur avancé et outils d'aide à la décision</strong><small>Licence d'Excellence IAG · S5 · 2026/2027 · Pr Mounir HANINE</small></div>
+  <a class="dl" href="documents/tableur-avance-aide-decision-iag-s5.pdf" download>PDF ↓</a>
+</header>
+
+<div class="scene">
+  <aside class="volet" id="volet" aria-label="Navigation dans le livre">
+    <div class="onglets" role="tablist">
+      <button type="button" data-v="som" aria-selected="true">Sommaire</button>
+      <button type="button" data-v="vig" aria-selected="false">Vignettes</button>
+      <button type="button" data-v="rech" aria-selected="false">Recherche</button>
+      <button type="button" class="x" id="fermer" aria-label="Fermer">×</button>
+    </div>
+    <div class="vue" id="v-som"></div>
+    <div class="vue vignettes" id="v-vig" hidden></div>
+    <div class="vue" id="v-rech" hidden>
+      <input id="q" type="search" placeholder="Ex. : RECHERCHEX, doublons…" aria-label="Rechercher dans le livre">
+      <p class="info" id="nres"></p><div id="res"></div>
+    </div>
+  </aside>
+
+  <main class="table" id="table">
+    <div class="chap" id="chap">Couverture</div>
+    <div class="zone" id="zone">
+      <button class="fl g" id="prec" type="button" aria-label="Page précédente">‹</button>
+      <div class="porte" id="porte"></div>
+      <button class="fl d" id="suiv" type="button" aria-label="Page suivante">›</button>
+    </div>
+    <input class="curseur" id="curseur" type="range" min="1" max="93" value="1" aria-label="Aller à la page">
+    <div class="outils">
+      <button type="button" id="b-volet">☰ Sommaire</button>
+      <button type="button" id="b-plan">Plan</button>
+      <label class="num">Page <input id="np" type="number" min="1" max="93" value="1"> / 93</label>
+      <button type="button" id="b-mode">1 page</button>
+      <button type="button" id="b-zoom">Agrandir</button>
+      <button type="button" id="b-plein">Plein écran</button>
+    </div>
+  </main>
+</div>
+
+<div class="loupe" id="loupe" hidden role="dialog" aria-modal="true" aria-label="Page agrandie">
+  <div class="lbar"><button type="button" id="l-prec">‹</button><span id="l-num"></span><button type="button" id="l-suiv">›</button>
+    <button type="button" id="l-moins">−</button><button type="button" id="l-plus">+</button><button type="button" id="l-x">Fermer ×</button></div>
+  <div class="lzone" id="lzone"><img id="l-img" alt=""></div>
+</div>
+
+<script src="feuilleter/page-flip.browser.js"></script>
+<script src="feuilleter/tableur-avance/texte.js"></script>
+<script src="feuilleter/livre.js"></script>
+</body>
+</html>

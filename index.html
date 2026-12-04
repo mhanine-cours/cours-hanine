@@ -252,7 +252,7 @@ const card=d=>`
       <div class="course-head"><div><div class="code">${esc(d.module)}</div><h3>${esc(d.titre)}</h3></div><span class="level">${esc(d.niveau)}</span></div>
       <p>${esc(d.desc||'')}</p>
       <div class="meta"><span>${esc(d.formation)}</span>${d.pages?`<span>${d.pages} pages</span>`:''}</div>
-      <div class="res"><a href="${esc(d.fichier)}" target="_blank" rel="noopener"><span class="fmt">PDF</span>Ouvrir le document</a><a href="module.html?m=${d.mid}">Page du module</a></div>
+      <div class="res">${d.livre?`<a href="${esc(d.livre)}"><span class="fmt">LIVRE</span>Feuilleter en ligne</a>`:''}<a href="${esc(d.fichier)}" target="_blank" rel="noopener"><span class="fmt">PDF</span>Ouvrir le document</a><a href="module.html?m=${d.mid}">Page du module</a></div>
     </article>`;
 function render(){
   const t=$('q').value.trim().toLowerCase();
