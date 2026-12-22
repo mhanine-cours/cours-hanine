@@ -122,18 +122,6 @@ details.rappel>summary small{font:500 12px var(--mono);color:var(--muted);margin
 .stage-label{font:500 10.5px var(--mono);color:var(--muted);text-align:center}
 @media (max-width:900px){.nx-hero{grid-template-columns:1fr}.picker{grid-template-columns:repeat(2,1fr)}.picker button:last-child{grid-column:span 2}.split{grid-template-columns:1fr}.tool{padding:18px}.vn-wrap{flex-direction:column}.rp .cols{grid-template-columns:1fr}}
 @media (max-width:480px){.picker .dd{display:none}.row input,.row select,.row input.wide{min-width:0;width:100%}.row label{flex:1 1 100%}.exo .q{font-size:19px}}
-/* ===== bascule FR / Darija ===== */
-.lang-switch{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px;background:var(--paper)}
-.lang-switch button{font:600 12.5px var(--body);padding:6px 14px;border-radius:999px;border:0;background:transparent;color:var(--muted);cursor:pointer}
-.lang-switch button.on{background:var(--accent);color:var(--accent-ink)}
-.ar-only{display:none}
-html[data-lang="ar"] .fr-only{display:none}
-html[data-lang="ar"] .ar-only{display:revert}
-html[data-lang="ar"] .ar-only.rp,html[data-lang="ar"] .ar-only.steps,html[data-lang="ar"] .ar-only.vn-info{direction:rtl;text-align:right;font-family:"IBM Plex Sans Arabic","IBM Plex Sans",var(--body)}
-html[data-lang="ar"] .ar-only.rp h4,html[data-lang="ar"] .ar-only .exm,html[data-lang="ar"] .ar-only .warn{text-align:right}
-html[data-lang="ar"] table.t.ar-only{direction:rtl}
-html[data-lang="ar"] .pick-row.ar-only,html[data-lang="ar"] .mem-row.ar-only,html[data-lang="ar"] .scorebar.ar-only,html[data-lang="ar"] .chips.ar-only{direction:rtl}
-html[data-lang="ar"] .exo.ar-only{direction:rtl;text-align:right}
 </style>
 </head>
 <body>
@@ -143,38 +131,32 @@ html[data-lang="ar"] .exo.ar-only{direction:rtl;text-align:right}
       <img class="logo" src="images/logo-fs-errachidia.svg" alt="Faculté des Sciences Errachidia – Université Moulay Ismail" width="952" height="662">
       <span><strong>Pr Mounir HANINE</strong><small>Faculté des Sciences Errachidia · Université Moulay Ismail</small></span>
     </a>
-    <div class="lang-switch" role="group" aria-label="Langue"><button id="lang-fr" class="on" type="button">FR</button><button id="lang-ar" type="button">دارجة</button></div>
     <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav class="menu" id="menu" aria-label="Navigation principale">
-      <a href="index.html"><span class="fr-only">Accueil</span><span class="ar-only">الرئيسية</span></a>
-      <a href="index.html#modules"><span class="fr-only">Modules</span><span class="ar-only">الموادّ</span></a>
-      <a href="index.html#cours"><span class="fr-only">Documents</span><span class="ar-only">الوثائق</span></a>
+      <a href="index.html">Accueil</a>
+      <a href="index.html#modules">Modules</a>
+      <a href="index.html#cours">Documents</a>
       <a href="qcm.html">QCM</a>
-      <a href="enseignants.html"><span class="fr-only">Enseignants</span><span class="ar-only">الأساتذة</span></a>
-      <a href="livres/"><span class="fr-only">Demande de livres</span><span class="ar-only">طلب الكتب</span></a>
-      <a href="apropos.html"><span class="fr-only">A propos</span><span class="ar-only">معلومات</span></a>
-      <a class="cta on" href="logiciels.html" aria-current="page"><span class="fr-only">Logiciels</span><span class="ar-only">البرامج</span></a>
+      <a href="enseignants.html">Enseignants</a>
+      <a href="livres/">Demande de livres</a>
+      <a href="apropos.html">A propos</a>
+      <a class="cta on" href="logiciels.html" aria-current="page">Logiciels</a>
     </nav>
   </div>
 </header>
 <main class="wrap page">
-  <div class="crumb"><a href="index.html">Accueil</a> / <a href="logiciels.html">Logiciels</a> / <span class="fr-only">Architecture des ordinateurs</span><span class="ar-only" dir="rtl">معمارية الحاسوب</span></div>
+  <div class="crumb"><a href="index.html">Accueil</a> / <a href="logiciels.html">Logiciels</a> / Architecture des ordinateurs</div>
   <section class="nx-hero">
     <div>
-      <div class="eyebrow fr-only">Logiciel didactique · Licence Digitalisation (S1)</div>
-      <div class="eyebrow ar-only" dir="rtl">برنامج تعليمي · Licence Digitalisation (S1)</div>
-      <h1 class="fr-only">Architecture des ordinateurs</h1>
-      <h1 class="ar-only" dir="rtl">معمارية الحاسوب</h1>
-      <p class="lead fr-only">Des systèmes informatiques au cycle fetch-decode-execute : schémas interactifs, simulateurs pas à pas et exercices corrigés, directement dans le navigateur.</p>
-      <p class="lead ar-only" dir="rtl">من الأنظمة المعلوماتية حتى دورة fetch-decode-execute: مخططات تفاعلية، محاكيات خطوة بخطوة، وتمارين محلولة، فالمتصفح مباشرة.</p>
-      <div class="chips fr-only"><span><b>6</b> chapitres</span><span><b>7</b> outils interactifs</span><span><b>∞</b> exercices corrigés</span><span>gratuit · sans inscription</span></div>
-      <div class="chips ar-only" dir="rtl"><span><b>6</b> فصول</span><span><b>7</b> أدوات تفاعلية</span><span><b>∞</b> تمارين محلولة</span><span>مجاني · بلا تسجيل</span></div>
-      <p class="byline fr-only">Conçu et développé par <b>Pr Mounir HANINE</b> · Faculté des Sciences Errachidia · Université Moulay Ismail</p>
-      <p class="byline ar-only" dir="rtl">تصميم وتطوير <b>الأستاذ منير حنين</b> · كلية العلوم الرشيدية · جامعة مولاي إسماعيل</p>
+      <div class="eyebrow">Logiciel didactique · Licence Digitalisation (S1)</div>
+      <h1>Architecture des ordinateurs</h1>
+      <p class="lead">Des systèmes informatiques au cycle fetch-decode-execute : schémas interactifs, simulateurs pas à pas et exercices corrigés, directement dans le navigateur.</p>
+      <div class="chips"><span><b>6</b> chapitres</span><span><b>7</b> outils interactifs</span><span><b>∞</b> exercices corrigés</span><span>gratuit · sans inscription</span></div>
+      <p class="byline">Conçu et développé par <b>Pr Mounir HANINE</b> · Faculté des Sciences Errachidia · Université Moulay Ismail</p>
     </div>
     <div class="screen" aria-hidden="true">
       <div class="dots"><i></i><i></i><i></i></div>
-      <small style="color:#a5c1d4" class="fr-only">cycle d'exécution</small><small style="color:#a5c1d4" class="ar-only" dir="rtl">دورة التنفيذ</small>
+      <small style="color:#a5c1d4">cycle d'exécution</small>
       <div class="big" id="scr-stage">FETCH<span class="cur" style="display:inline-block;width:8px;height:1em;background:#5bb3dc;vertical-align:-2px;margin-left:4px;animation:blink 1s steps(1) infinite"></span></div>
       <div class="ln"><small>instruction</small><b id="scr-instr">ADD R1,R2</b></div>
       <div class="ln"><small>PC</small><b id="scr-pc">0x0100</b></div>
@@ -184,21 +166,19 @@ html[data-lang="ar"] .exo.ar-only{direction:rtl;text-align:right}
   </section>
 
   <div class="picker" role="tablist" aria-label="Chapitres">
-    <button role="tab" data-t="intro" aria-selected="true"><span class="ic">VN</span><span class="tt fr-only">Introduction</span><span class="tt ar-only" dir="rtl">تقديم</span><span class="dd fr-only">Systèmes informatiques, Von Neumann</span><span class="dd ar-only" dir="rtl">الأنظمة المعلوماتية، Von Neumann</span></button>
-    <button role="tab" data-t="rep" aria-selected="false"><span class="ic">01</span><span class="tt fr-only">Représentation</span><span class="tt ar-only" dir="rtl">تمثيل المعلومة</span><span class="dd fr-only">Binaire, complément à 2, ASCII</span><span class="dd ar-only" dir="rtl">ثنائي، متمم 2، ASCII</span></button>
-    <button role="tab" data-t="org" aria-selected="false"><span class="ic">CPU</span><span class="tt fr-only">Organisation interne</span><span class="tt ar-only" dir="rtl">التنظيم الداخلي</span><span class="dd fr-only">UAL, UC, registres, bus</span><span class="dd ar-only" dir="rtl">UAL، UC، سجلات، bus</span></button>
-    <button role="tab" data-t="mem" aria-selected="false"><span class="ic">MEM</span><span class="tt fr-only">Mémoire</span><span class="tt ar-only" dir="rtl">الذاكرة</span><span class="dd fr-only">Hiérarchie, adressage, pagination</span><span class="dd ar-only" dir="rtl">الهرمية، العنونة، التقسيم لصفحات</span></button>
-    <button role="tab" data-t="trait" aria-selected="false"><span class="ic">FDE</span><span class="tt fr-only">Traitement</span><span class="tt ar-only" dir="rtl">المعالجة</span><span class="dd fr-only">Cycle d'exécution, pipeline, RISC/CISC</span><span class="dd ar-only" dir="rtl">دورة التنفيذ، pipeline، RISC/CISC</span></button>
-    <button role="tab" data-t="es" aria-selected="false"><span class="ic">I/O</span><span class="tt fr-only">Périphériques</span><span class="tt ar-only" dir="rtl">الملحقات</span><span class="dd fr-only">Polling, interruption, DMA</span><span class="dd ar-only" dir="rtl">Polling، انقطاع، DMA</span></button>
-    <button role="tab" data-t="exo" aria-selected="false"><span class="ic">✓</span><span class="tt fr-only">Exercices corrigés</span><span class="tt ar-only" dir="rtl">تمارين محلولة</span><span class="dd fr-only">Entraînement avec score et correction</span><span class="dd ar-only" dir="rtl">تداريب مع النقطة والتصحيح</span></button>
+    <button role="tab" data-t="intro" aria-selected="true"><span class="ic">VN</span><span class="tt">Introduction</span><span class="dd">Systèmes informatiques, Von Neumann</span></button>
+    <button role="tab" data-t="rep" aria-selected="false"><span class="ic">01</span><span class="tt">Représentation</span><span class="dd">Binaire, complément à 2, ASCII</span></button>
+    <button role="tab" data-t="org" aria-selected="false"><span class="ic">CPU</span><span class="tt">Organisation interne</span><span class="dd">UAL, UC, registres, bus</span></button>
+    <button role="tab" data-t="mem" aria-selected="false"><span class="ic">MEM</span><span class="tt">Mémoire</span><span class="dd">Hiérarchie, adressage, pagination</span></button>
+    <button role="tab" data-t="trait" aria-selected="false"><span class="ic">FDE</span><span class="tt">Traitement</span><span class="dd">Cycle d'exécution, pipeline, RISC/CISC</span></button>
+    <button role="tab" data-t="es" aria-selected="false"><span class="ic">I/O</span><span class="tt">Périphériques</span><span class="dd">Polling, interruption, DMA</span></button>
+    <button role="tab" data-t="exo" aria-selected="false"><span class="ic">✓</span><span class="tt">Exercices corrigés</span><span class="dd">Entraînement avec score et correction</span></button>
   </div>
 
   <!-- 1. Introduction -->
   <section class="tool on" id="intro">
-    <h2 class="fr-only">Introduction aux systèmes informatiques</h2><h2 class="ar-only" dir="rtl">تقديم للأنظمة المعلوماتية</h2>
-    <p class="sub fr-only">Comprendre ce qu'est un ordinateur avant d'en étudier les rouages.</p>
-    <p class="sub ar-only" dir="rtl">نفهمو شنو هو الحاسوب قبل ما نديرو فالتفاصيل ديالو.</p>
-    <details class="rappel fr-only"><summary>📘 Cours et exemples <small>afficher / masquer</small></summary><div class="rp">
+    <h2>Introduction aux systèmes informatiques</h2><p class="sub">Comprendre ce qu'est un ordinateur avant d'en étudier les rouages.</p>
+    <details class="rappel"><summary>📘 Cours et exemples <small>afficher / masquer</small></summary><div class="rp">
 <h4>1. Qu'est-ce qu'un système informatique ?</h4>
 <p>Un système informatique est l'association de trois éléments indissociables : le <b>matériel</b> (hardware), le <b>logiciel</b> (software) et l'<b>utilisateur</b>. Sans logiciel, le matériel est inerte ; sans matériel, le logiciel n'a pas de support d'exécution.</p>
 <div class="exm"><b class="t">Analogie</b>le matériel est la cuisine et ses appareils, le logiciel est la recette, l'utilisateur est le cuisinier qui suit la recette pour transformer les appareils en plat fini.</div>
@@ -215,45 +195,25 @@ html[data-lang="ar"] .exo.ar-only{direction:rtl;text-align:right}
 <p>Proposée en 1945, elle reste la base de la quasi-totalité des ordinateurs actuels. Son principe clé : <b>les instructions du programme et les données sont stockées dans la même mémoire</b>, et traitées de la même manière (machine à programme stocké).</p>
 <div class="warn">⚠ Goulot d'étranglement de Von Neumann : instructions et données empruntent le même bus vers la même mémoire, ce qui limite la vitesse d'échange — d'où l'intérêt de la mémoire cache.</div>
 </div></details>
-    <details class="rappel ar-only" dir="rtl"><summary>📘 الدرس والأمثلة <small>بان / خبّي</small></summary><div class="rp">
-<h4>1. شنو هو النظام المعلوماتي؟</h4>
-<p>النظام المعلوماتي هو تجميع ديال ثلاث عناصر ما يمكنش يتفرقو: <b>المادة</b> (hardware)، <b>البرنامج</b> (software) و<b>المستعمل</b>. بلا برنامج، المادة ما خدامة والو؛ بلا مادة، البرنامج ما عندوش فين يتنفذ.</p>
-<div class="exm"><b class="t">مثال</b>المادة هي الكوزينة والأدوات ديالها، البرنامج هو الوصفة، والمستعمل هو الطباخ اللي كيتبع الوصفة باش يحول الأدوات لطبق ناضي.</div>
-<h4>2. النظام الرقمي مقابل النظام المعلوماتي</h4>
-<p><b>النظام الرقمي</b> كيخدم بقيم محدودة (0 و1) — بحال الآلة الحاسبة البسيطة أو الساعة الرقمية. <b>النظام المعلوماتي</b> هو نظام رقمي <b>قابل للبرمجة</b>: كيّنفذ سلاسل ديال التعليمات مختلفة حسب البرنامج المسجل فالذاكرة، بلا ما نبدلو المادة.</p>
-<h4>3. تصنيف الحواسيب</h4>
-<table class="t"><tr><th>الصنف</th><th>الميزة</th><th>مثال</th></tr>
-<tr><td>حاسوب عملاق</td><td>قوة حساب قصوى</td><td>محاكاة الطقس</td></tr>
-<tr><td>خادوم (Serveur)</td><td>كيخدم بزاف ديال المستعملين فنفس الوقت</td><td>خادوم ويب، قاعدة بيانات</td></tr>
-<tr><td>حاسوب شخصي</td><td>للاستعمال الفردي</td><td>PC مكتب، لابطوب</td></tr>
-<tr><td>نظام مدمج</td><td>وظيفة محددة، مدمج فشي جهاز</td><td>أدوات منزلية، سيارات، IoT</td></tr>
-<tr><td>جهاز متنقل</td><td>توازن بين القوة والبطارية</td><td>سمارتفون، تابلات</td></tr></table>
-<h4>4. معمارية Von Neumann</h4>
-<p>اقترحات سنة 1945، وبقات أساس غالبية الحواسيب ديال اليوم. المبدأ الأساسي ديالها: <b>تعليمات البرنامج والمعطيات متخزنين فنفس الذاكرة</b>، وكيتعاملو معاهم بنفس الطريقة (آلة ببرنامج مخزن).</p>
-<div class="warn">⚠ عنق الزجاجة ديال Von Neumann: التعليمات والمعطيات كيستعملو نفس الـ bus لنفس الذاكرة، هاد الشي كيحد من سرعة التبادل — من هنا جات أهمية الـ cache.</div>
-</div></details>
     <div class="vn-wrap">
       <svg class="vn-svg" viewBox="0 0 340 230" xmlns="http://www.w3.org/2000/svg">
-        <g class="vn-box" data-k="cpu"><rect x="90" y="10" width="160" height="62" rx="8"/><text class="fr-only" x="170" y="36" text-anchor="middle">Unité Centrale</text><text class="ar-only" x="170" y="36" text-anchor="middle">الوحدة المركزية</text><text class="small fr-only" x="170" y="52" text-anchor="middle">(UAL + UC + registres)</text><text class="small ar-only" x="170" y="52" text-anchor="middle">(UAL + UC + سجلات)</text></g>
-        <g class="vn-box" data-k="mem"><rect x="90" y="104" width="160" height="52" rx="8"/><text class="fr-only" x="170" y="134" text-anchor="middle">Mémoire centrale</text><text class="ar-only" x="170" y="134" text-anchor="middle">الذاكرة المركزية</text></g>
-        <g class="vn-box" data-k="in"><rect x="10" y="178" width="130" height="46" rx="8"/><text class="fr-only" x="75" y="206" text-anchor="middle">Entrée</text><text class="ar-only" x="75" y="206" text-anchor="middle">الدخل</text></g>
-        <g class="vn-box" data-k="out"><rect x="200" y="178" width="130" height="46" rx="8"/><text class="fr-only" x="265" y="206" text-anchor="middle">Sortie</text><text class="ar-only" x="265" y="206" text-anchor="middle">الخرج</text></g>
+        <g class="vn-box" data-k="cpu"><rect x="90" y="10" width="160" height="62" rx="8"/><text x="170" y="36" text-anchor="middle">Unité Centrale</text><text class="small" x="170" y="52" text-anchor="middle">(UAL + UC + registres)</text></g>
+        <g class="vn-box" data-k="mem"><rect x="90" y="104" width="160" height="52" rx="8"/><text x="170" y="134" text-anchor="middle">Mémoire centrale</text></g>
+        <g class="vn-box" data-k="in"><rect x="10" y="178" width="130" height="46" rx="8"/><text x="75" y="206" text-anchor="middle">Entrée</text></g>
+        <g class="vn-box" data-k="out"><rect x="200" y="178" width="130" height="46" rx="8"/><text x="265" y="206" text-anchor="middle">Sortie</text></g>
         <line class="vn-bus" x1="170" y1="72" x2="170" y2="104"/>
         <line class="vn-bus" x1="90" y1="130" x2="75" y2="130"/><line class="vn-bus" x1="75" y1="130" x2="75" y2="178"/>
         <line class="vn-bus" x1="250" y1="130" x2="265" y2="130"/><line class="vn-bus" x1="265" y1="130" x2="265" y2="178"/>
         <text x="178" y="92" style="fill:var(--accent);font:600 10px var(--mono)">bus</text>
       </svg>
-      <div class="vn-info steps fr-only" id="vn-info"><p>Cliquez sur un bloc du schéma pour afficher sa description.</p></div>
-      <div class="vn-info steps ar-only" id="vn-info-ar" dir="rtl"><p>ضغط على بلوك فالمخطط باش يبان الوصف ديالو.</p></div>
+      <div class="vn-info steps" id="vn-info"><p>Cliquez sur un bloc du schéma pour afficher sa description.</p></div>
     </div>
   </section>
 
   <!-- 2. Représentation -->
   <section class="tool" id="rep">
-    <h2 class="fr-only">Représentation de l'information</h2><h2 class="ar-only" dir="rtl">تمثيل المعلومة</h2>
-    <p class="sub fr-only">Comment un ordinateur, qui ne connaît que des 0 et des 1, représente-t-il nombres, textes et instructions ?</p>
-    <p class="sub ar-only" dir="rtl">كيفاش حاسوب ما كيعرفش غير 0 و1 كيمثل الأرقام، النصوص والتعليمات؟</p>
-    <details class="rappel fr-only"><summary>📘 Cours et exemples <small>afficher / masquer</small></summary><div class="rp">
+    <h2>Représentation de l'information</h2><p class="sub">Comment un ordinateur, qui ne connaît que des 0 et des 1, représente-t-il nombres, textes et instructions ?</p>
+    <details class="rappel"><summary>📘 Cours et exemples <small>afficher / masquer</small></summary><div class="rp">
 <h4>1. Codage des nombres entiers</h4>
 <p>Un nombre décimal se convertit en base 2 par divisions successives, et inversement par développement en puissances. Pour les entiers <b>négatifs</b>, on utilise le <b>complément à 2</b> : on inverse tous les bits du nombre positif, puis on ajoute 1.</p>
 <div class="exm"><b class="t">Exemple : −20 sur 8 bits</b>20 = 0001 0100 → inversion : 1110 1011 → +1 : <b>1110 1100</b></div>
@@ -265,39 +225,25 @@ html[data-lang="ar"] .exo.ar-only{direction:rtl;text-align:right}
 <h4>4. Instructions machine</h4>
 <p>Une instruction est elle-même un nombre binaire : un <b>code opération</b> (quoi faire) et des <b>opérandes</b> (sur quoi agir). Le processeur ne distingue une instruction d'une donnée que par la façon dont il l'interprète.</p>
 </div></details>
-    <details class="rappel ar-only" dir="rtl"><summary>📘 الدرس والأمثلة <small>بان / خبّي</small></summary><div class="rp">
-<h4>1. ترميز الأعداد الصحيحة</h4>
-<p>العدد العشري كيتحول للقاعدة 2 بقسمات متتالية، والعكس بالعكس بتطوير القوى. بالنسبة للأعداد <b>السالبة</b>، كنستعملو <b>متمم 2</b>: كنقلبو جميع البيتات ديال العدد الموجب، من بعد كنزيدو 1.</p>
-<div class="exm"><b class="t">مثال: −20 على 8 بيتات</b>20 = 0001 0100 → القلب: 1110 1011 → +1: <b>1110 1100</b></div>
-<h4>2. الأعداد الحقيقية (الفاصلة العائمة، IEEE 754)</h4>
-<p>العدد الحقيقي كيتقسم ل<b>بيت الإشارة</b>، <b>الأس</b> و<b>المَنتيسة</b> — هو المعادل الثنائي للكتابة العلمية.</p>
-<div class="warn">⚠ 0.1 + 0.2 ما كيعطيش بالضبط 0.3 فالفاصلة العائمة: 0.1 ما عندوش كتابة ثنائية نهائية، من هنا كيجي خطأ التقريب.</div>
-<h4>3. الحروف: ASCII و Unicode</h4>
-<p><b>ASCII</b> كيرمز 128 حرف على 7 بيتات. <b>Unicode</b> (غالبا بـ UTF-8) كيوسع هاد المبدأ لأكثر من مليون حرف، لجميع لغات العالم.</p>
-<h4>4. تعليمات الآلة</h4>
-<p>التعليمة هي فنفسها عدد ثنائي: <b>كود العملية</b> (شنو غادي يدير) و<b>المعاملات</b> (على شنو غادي يخدم). المعالج ما كيفرقش بين تعليمة ومعطى غير من الطريقة اللي بيها كيفسرها.</p>
-</div></details>
     <div class="split">
-      <div><h3 class="fr-only">Convertisseur binaire / décimal / hexadécimal</h3><h3 class="ar-only" dir="rtl">محول ثنائي / عشري / سادس عشري</h3>
-        <div class="console"><div class="row"><label><span class="fr-only">Nombre décimal</span><span class="ar-only" dir="rtl">عدد عشري</span><input id="cv-val" value="45" autocomplete="off" inputmode="numeric"></label></div>
-          <div class="ex"><span class="fr-only">Exemples : </span><span class="ar-only" dir="rtl">أمثلة: </span><button data-v="77">77</button><button data-v="255">255</button><button data-v="1024">1024</button></div></div>
+      <div><h3>Convertisseur binaire / décimal / hexadécimal</h3>
+        <div class="console"><div class="row"><label>Nombre décimal<input id="cv-val" value="45" autocomplete="off" inputmode="numeric"></label></div>
+          <div class="ex">Exemples : <button data-v="77">77</button><button data-v="255">255</button><button data-v="1024">1024</button></div></div>
         <div id="cv-out"></div></div>
-      <div><h3 class="fr-only">Complément à 2 (8 bits)</h3><h3 class="ar-only" dir="rtl">متمم 2 (8 بيتات)</h3>
-        <div class="console"><div class="row"><label><span class="fr-only">Entier signé</span><span class="ar-only" dir="rtl">عدد صحيح موقّع</span><input id="c2-val" value="-20" autocomplete="off"></label></div>
-          <div class="ex"><span class="fr-only">Exemples : </span><span class="ar-only" dir="rtl">أمثلة: </span><button data-c2="-1">−1</button><button data-c2="-45">−45</button><button data-c2="-128">−128</button><button data-c2="100">100</button></div></div>
+      <div><h3>Complément à 2 (8 bits)</h3>
+        <div class="console"><div class="row"><label>Entier signé<input id="c2-val" value="-20" autocomplete="off"></label></div>
+          <div class="ex">Exemples : <button data-c2="-1">−1</button><button data-c2="-45">−45</button><button data-c2="-128">−128</button><button data-c2="100">100</button></div></div>
         <div id="c2-out"></div></div>
     </div>
-    <h3 style="font:600 15px var(--body);margin:20px 0 10px"><span class="fr-only">Table ASCII rapide</span><span class="ar-only" dir="rtl">جدول ASCII سريع</span></h3>
-    <div class="console"><div class="row"><label><span class="fr-only">Texte</span><span class="ar-only" dir="rtl">نص</span><input id="as-val" class="wide" value="Hanine" autocomplete="off"></label></div></div>
+    <h3 style="font:600 15px var(--body);margin:20px 0 10px">Table ASCII rapide</h3>
+    <div class="console"><div class="row"><label>Texte<input id="as-val" class="wide" value="Hanine" autocomplete="off"></label></div></div>
     <div id="as-out"></div>
   </section>
 
   <!-- 3. Organisation interne -->
   <section class="tool" id="org">
-    <h2 class="fr-only">Organisation interne d'un ordinateur</h2><h2 class="ar-only" dir="rtl">التنظيم الداخلي ديال الحاسوب</h2>
-    <p class="sub fr-only">Les composants physiques et la façon dont ils communiquent entre eux.</p>
-    <p class="sub ar-only" dir="rtl">المكونات المادية والطريقة اللي بيها كيتواصلو مع بعضياتهم.</p>
-    <details class="rappel fr-only"><summary>📘 Cours et exemples <small>afficher / masquer</small></summary><div class="rp">
+    <h2>Organisation interne d'un ordinateur</h2><p class="sub">Les composants physiques et la façon dont ils communiquent entre eux.</p>
+    <details class="rappel"><summary>📘 Cours et exemples <small>afficher / masquer</small></summary><div class="rp">
 <h4>1. Les composants principaux</h4>
 <p>L'<b>unité centrale (CPU)</b> exécute les instructions, la <b>mémoire</b> stocke programmes et données, les <b>périphériques</b> échangent avec l'extérieur.</p>
 <h4>2. Structure du processeur</h4>
@@ -310,41 +256,19 @@ html[data-lang="ar"] .exo.ar-only{direction:rtl;text-align:right}
 <p>Le <b>bus d'adresses</b> désigne la case mémoire visée, le <b>bus de données</b> transporte la valeur lue ou écrite, le <b>bus de contrôle</b> synchronise l'opération (lecture/écriture).</p>
 <div class="exm"><b class="t">Exemple : LOAD R1,[200]</b>contrôle → signal « lecture » ; adresses → valeur 200 ; données → la mémoire renvoie son contenu, stocké dans R1.</div>
 </div></details>
-    <details class="rappel ar-only" dir="rtl"><summary>📘 الدرس والأمثلة <small>بان / خبّي</small></summary><div class="rp">
-<h4>1. المكونات الأساسية</h4>
-<p><b>الوحدة المركزية (CPU)</b> كتنفذ التعليمات، <b>الذاكرة</b> كتخزن البرامج والمعطيات، <b>الملحقات</b> كتتبادل مع الخارج.</p>
-<h4>2. بنية المعالج</h4>
-<table class="t"><tr><th>البلوك</th><th>الدور</th></tr>
-<tr><td>UAL</td><td>حسابات رياضية ومنطقية</td></tr>
-<tr><td>UC</td><td>كيقود ترتيب التعليمات</td></tr>
-<tr><td>السجلات</td><td>ذاكرة سريعة بزاف داخل CPU</td></tr>
-<tr><td>الساعة (Horloge)</td><td>كتحدد وتيرة التنفيذ (التردد بـ GHz)</td></tr></table>
-<h4>3. البصات (Bus)</h4>
-<p><b>بص العناوين</b> كيحدد الخانة ديال الذاكرة المقصودة، <b>بص المعطيات</b> كينقل القيمة المقروءة أو المكتوبة، <b>بص التحكم</b> كينسق العملية (قراءة/كتابة).</p>
-<div class="exm"><b class="t">مثال: LOAD R1,[200]</b>التحكم → إشارة «قراءة»؛ العناوين → القيمة 200؛ المعطيات → الذاكرة كترجع المحتوى ديالها، يتخزن فـ R1.</div>
-</div></details>
-    <h3 class="fr-only" style="font:600 15px var(--body);margin:0 0 10px">Explorateur de bus</h3>
-    <h3 class="ar-only" dir="rtl" style="font:600 15px var(--body);margin:0 0 10px">مستكشف البصات</h3>
-    <div class="pick-row fr-only" id="bus-pick">
+    <h3 style="font:600 15px var(--body);margin:0 0 10px">Explorateur de bus</h3>
+    <div class="pick-row" id="bus-pick">
       <button data-k="adresse" class="sel">Bus d'adresses</button>
       <button data-k="donnees">Bus de données</button>
       <button data-k="controle">Bus de contrôle</button>
     </div>
-    <div class="pick-row ar-only" id="bus-pick-ar" dir="rtl">
-      <button data-k="adresse" class="sel">بص العناوين</button>
-      <button data-k="donnees">بص المعطيات</button>
-      <button data-k="controle">بص التحكم</button>
-    </div>
-    <div class="steps fr-only" id="bus-out"></div>
-    <div class="steps ar-only" id="bus-out-ar" dir="rtl"></div>
+    <div class="steps" id="bus-out"></div>
   </section>
 
   <!-- 4. Mémoire -->
   <section class="tool" id="mem">
-    <h2 class="fr-only">Mémoire</h2><h2 class="ar-only" dir="rtl">الذاكرة</h2>
-    <p class="sub fr-only">Pourquoi un ordinateur a-t-il plusieurs types de mémoire, et comment s'organisent-ils ?</p>
-    <p class="sub ar-only" dir="rtl">علاش الحاسوب عندو بزاف ديال أنواع الذاكرة، وكيفاش متنظمين؟</p>
-    <details class="rappel fr-only"><summary>📘 Cours et exemples <small>afficher / masquer</small></summary><div class="rp">
+    <h2>Mémoire</h2><p class="sub">Pourquoi un ordinateur a-t-il plusieurs types de mémoire, et comment s'organisent-ils ?</p>
+    <details class="rappel"><summary>📘 Cours et exemples <small>afficher / masquer</small></summary><div class="rp">
 <h4>1. La hiérarchie mémoire</h4>
 <p>Plus une mémoire est rapide, plus elle est chère et petite. On organise donc la mémoire en niveaux, des registres (les plus rapides) au stockage de masse (le plus grand, le plus lent).</p>
 <h4>2. Adressage, latence, bande passante</h4>
@@ -355,38 +279,21 @@ html[data-lang="ar"] .exo.ar-only{direction:rtl;text-align:right}
 <h4>4. Mémoire virtuelle et pagination</h4>
 <p>La mémoire virtuelle donne l'illusion d'un espace continu plus grand que la RAM physique. La mémoire est découpée en <b>pages</b> de taille fixe, traduites en adresses physiques par une table de pages.</p>
 </div></details>
-    <details class="rappel ar-only" dir="rtl"><summary>📘 الدرس والأمثلة <small>بان / خبّي</small></summary><div class="rp">
-<h4>1. هرمية الذاكرة</h4>
-<p>كلما كانت الذاكرة سريعة، كلما كانت غالية وصغيرة. فهاد الشي كنرتبو الذاكرة فمستويات، من السجلات (الأسرع) حتى للتخزين الكبير (الأكبر، الأبطأ).</p>
-<h4>2. العنونة، التأخير، عرض النطاق</h4>
-<p>كل خانة فالذاكرة عندها <b>عنوان</b> خاص بيها. <b>التأخير (latence)</b> هو الوقت ديال الانتظار، و<b>عرض النطاق</b> هو الحجم اللي كيتنقل فالثانية.</p>
-<div class="exm"><b class="t">عدد العناوين</b>ببص ديال n بيت، كنعنونو 2<sup>n</sup> خانة. بـ n = 16: 2<sup>16</sup> = <b>65 536</b> خانة (64 كيلوبايت).</div>
-<h4>3. متطايرة / غير متطايرة</h4>
-<p><b>RAM</b> متطايرة (كتخسر المحتوى ملي يطفى التيار). <b>ROM</b>، SSD والقرص الصلب غير متطايرين.</p>
-<h4>4. الذاكرة الافتراضية والتقسيم لصفحات</h4>
-<p>الذاكرة الافتراضية كتعطي الوهم ديال فضاء متصل أكبر من RAM الحقيقية. الذاكرة متقسمة ل<b>صفحات</b> بحجم ثابت، كتترجم لعناوين حقيقية بواسطة جدول الصفحات.</p>
-</div></details>
-    <h3 class="fr-only" style="font:600 15px var(--body);margin:0 0 10px">Pyramide mémoire (cliquable)</h3>
-    <h3 class="ar-only" dir="rtl" style="font:600 15px var(--body);margin:0 0 10px">هرم الذاكرة (قابل للضغط)</h3>
-    <div id="mem-list" class="fr-only"></div>
-    <div id="mem-list-ar" class="ar-only" dir="rtl"></div>
-    <div class="steps fr-only" id="mem-out" style="margin-top:12px"><p>Cliquez sur un niveau pour afficher ses caractéristiques.</p></div>
-    <div class="steps ar-only" id="mem-out-ar" dir="rtl" style="margin-top:12px"><p>ضغط على مستوى باش تبان خصائصو.</p></div>
-    <h3 class="fr-only" style="font:600 15px var(--body);margin:22px 0 10px">Calculateur de pagination</h3>
-    <h3 class="ar-only" dir="rtl" style="font:600 15px var(--body);margin:22px 0 10px">حاسبة التقسيم لصفحات</h3>
+    <h3 style="font:600 15px var(--body);margin:0 0 10px">Pyramide mémoire (cliquable)</h3>
+    <div id="mem-list"></div>
+    <div class="steps" id="mem-out" style="margin-top:12px"><p>Cliquez sur un niveau pour afficher ses caractéristiques.</p></div>
+    <h3 style="font:600 15px var(--body);margin:22px 0 10px">Calculateur de pagination</h3>
     <div class="console"><div class="row">
-      <label><span class="fr-only">Adresse virtuelle</span><span class="ar-only" dir="rtl">عنوان افتراضي</span><input id="pg-addr" value="18500" inputmode="numeric"></label>
-      <label><span class="fr-only">Taille de page (octets)</span><span class="ar-only" dir="rtl">حجم الصفحة (بايت)</span><select id="pg-size"><option value="4096" selected>4096 (4 Ko)</option><option value="1024">1024 (1 Ko)</option><option value="65536">65536 (64 Ko)</option></select></label>
+      <label>Adresse virtuelle<input id="pg-addr" value="18500" inputmode="numeric"></label>
+      <label>Taille de page (octets)<select id="pg-size"><option value="4096" selected>4096 (4 Ko)</option><option value="1024">1024 (1 Ko)</option><option value="65536">65536 (64 Ko)</option></select></label>
     </div></div>
     <div class="steps" id="pg-out"></div>
   </section>
 
   <!-- 5. Traitement -->
   <section class="tool" id="trait">
-    <h2 class="fr-only">Traitement de l'information</h2><h2 class="ar-only" dir="rtl">معالجة المعلومة</h2>
-    <p class="sub fr-only">Comment le processeur exécute-t-il concrètement un programme, instruction par instruction ?</p>
-    <p class="sub ar-only" dir="rtl">كيفاش المعالج كينفذ برنامج، تعليمة بتعليمة؟</p>
-    <details class="rappel fr-only"><summary>📘 Cours et exemples <small>afficher / masquer</small></summary><div class="rp">
+    <h2>Traitement de l'information</h2><p class="sub">Comment le processeur exécute-t-il concrètement un programme, instruction par instruction ?</p>
+    <details class="rappel"><summary>📘 Cours et exemples <small>afficher / masquer</small></summary><div class="rp">
 <h4>1. Le cycle Fetch — Decode — Execute</h4>
 <p><b>Fetch</b> : le CPU lit l'instruction pointée par PC. <b>Decode</b> : l'UC interprète le code opération et les opérandes. <b>Execute</b> : l'UAL réalise l'opération, PC avance.</p>
 <h4>2. Typologie des instructions</h4>
@@ -398,39 +305,19 @@ html[data-lang="ar"] .exo.ar-only{direction:rtl;text-align:right}
 <h4>5. RISC vs CISC</h4>
 <table class="t"><tr><th>RISC</th><th>CISC</th></tr><tr><td>instructions simples, taille fixe, 1 cycle</td><td>instructions complexes, taille variable, plusieurs cycles</td></tr><tr><td>ARM, RISC-V</td><td>x86</td></tr></table>
 </div></details>
-    <details class="rappel ar-only" dir="rtl"><summary>📘 الدرس والأمثلة <small>بان / خبّي</small></summary><div class="rp">
-<h4>1. دورة Fetch — Decode — Execute</h4>
-<p><b>Fetch</b>: CPU كيقرا التعليمة اللي مؤشر عليها PC. <b>Decode</b>: UC كيفسر كود العملية والمعاملات. <b>Execute</b>: UAL كيدير العملية، PC كيتقدم.</p>
-<h4>2. أنواع التعليمات</h4>
-<p><b>نقل</b> (تحريك معطى)، <b>حسابية</b> (ADD, SUB…)، <b>منطقية</b> (AND, OR, NOT) و<b>قفزة / تفرع</b> (حلقات، شروط، نداءات الدوال).</p>
-<h4>3. الـ Pipeline</h4>
-<p>بدل ما ينتظر نهاية تعليمة، المعالج كيداخل مراحل بزاف ديال التعليمات بالتوازي، بحال سلسلة ديال التركيب.</p>
-<h4>4. المترجم، المُجمِّع، المفسر</h4>
-<p><b>المترجم (compilateur)</b> كيترجم البرنامج كامل قبل التنفيذ. <b>المجمّع (assembleur)</b> كيترجم لغة قريبة من الآلة. <b>المفسر (interpréteur)</b> كيترجم وينفذ سطر بسطر.</p>
-<h4>5. RISC مقابل CISC</h4>
-<table class="t"><tr><th>RISC</th><th>CISC</th></tr><tr><td>تعليمات بسيطة، حجم ثابت، دورة وحدة</td><td>تعليمات معقدة، حجم متغير، بزاف ديال الدورات</td></tr><tr><td>ARM، RISC-V</td><td>x86</td></tr></table>
-</div></details>
-    <h3 class="fr-only" style="font:600 15px var(--body);margin:0 0 10px">Simulateur pas à pas</h3>
-    <h3 class="ar-only" dir="rtl" style="font:600 15px var(--body);margin:0 0 10px">محاكي خطوة بخطوة</h3>
-    <div class="row fr-only"><button class="btn" id="cy-next" type="button">Etape suivante ▶</button><button class="btn ghost" id="cy-reset" type="button">Réinitialiser</button><span class="qtag" id="cy-count">Instruction 1 / 3</span></div>
-    <div class="row ar-only" dir="rtl"><button class="btn" id="cy-next-ar" type="button">◀ الخطوة اللي بعدها</button><button class="btn ghost" id="cy-reset-ar" type="button">إعادة الضبط</button><span class="qtag" id="cy-count-ar">التعليمة 1 / 3</span></div>
-    <div class="steps fr-only" id="cy-out"><p>Cliquez sur « Etape suivante » pour dérouler le cycle fetch-decode-execute sur un petit programme (ADD, STORE, JUMP).</p></div>
-    <div class="steps ar-only" id="cy-out-ar" dir="rtl"><p>ضغط على «الخطوة اللي بعدها» باش تتبع دورة fetch-decode-execute على برنامج صغير (ADD, STORE, JUMP).</p></div>
-    <h3 class="fr-only" style="font:600 15px var(--body);margin:22px 0 10px">Pipeline à 5 étages</h3>
-    <h3 class="ar-only" dir="rtl" style="font:600 15px var(--body);margin:22px 0 10px">Pipeline بـ 5 مراحل</h3>
-    <div class="row fr-only"><button class="btn" id="pipe-next" type="button">Avancer d'un cycle</button><button class="btn ghost" id="pipe-reset" type="button">Réinitialiser</button></div>
-    <div class="row ar-only" dir="rtl"><button class="btn" id="pipe-next-ar" type="button">تقدم دورة وحدة</button><button class="btn ghost" id="pipe-reset-ar" type="button">إعادة الضبط</button></div>
+    <h3 style="font:600 15px var(--body);margin:0 0 10px">Simulateur pas à pas</h3>
+    <div class="row"><button class="btn" id="cy-next" type="button">Etape suivante ▶</button><button class="btn ghost" id="cy-reset" type="button">Réinitialiser</button><span class="qtag" id="cy-count">Instruction 1 / 3</span></div>
+    <div class="steps" id="cy-out"><p>Cliquez sur « Etape suivante » pour dérouler le cycle fetch-decode-execute sur un petit programme (ADD, STORE, JUMP).</p></div>
+    <h3 style="font:600 15px var(--body);margin:22px 0 10px">Pipeline à 5 étages</h3>
+    <div class="row"><button class="btn" id="pipe-next" type="button">Avancer d'un cycle</button><button class="btn ghost" id="pipe-reset" type="button">Réinitialiser</button></div>
     <div class="pipe-grid" id="pipe-grid"></div>
-    <div class="pipe-grid fr-only" style="margin-top:0"><span class="stage-label">Fetch</span><span class="stage-label">Decode</span><span class="stage-label">Execute</span><span class="stage-label">Mémoire</span><span class="stage-label">Ecriture</span></div>
-    <div class="pipe-grid ar-only" dir="rtl" style="margin-top:0"><span class="stage-label">Fetch</span><span class="stage-label">Decode</span><span class="stage-label">Execute</span><span class="stage-label">الذاكرة</span><span class="stage-label">الكتابة</span></div>
+    <div class="pipe-grid" style="margin-top:0"><span class="stage-label">Fetch</span><span class="stage-label">Decode</span><span class="stage-label">Execute</span><span class="stage-label">Mémoire</span><span class="stage-label">Ecriture</span></div>
   </section>
 
   <!-- 6. E/S -->
   <section class="tool" id="es">
-    <h2 class="fr-only">Périphériques et entrées/sorties</h2><h2 class="ar-only" dir="rtl">الملحقات والدخل/الخرج</h2>
-    <p class="sub fr-only">Comment l'ordinateur communique-t-il avec le monde extérieur ?</p>
-    <p class="sub ar-only" dir="rtl">كيفاش الحاسوب كيتواصل مع العالم الخارجي؟</p>
-    <details class="rappel fr-only"><summary>📘 Cours et exemples <small>afficher / masquer</small></summary><div class="rp">
+    <h2>Périphériques et entrées/sorties</h2><p class="sub">Comment l'ordinateur communique-t-il avec le monde extérieur ?</p>
+    <details class="rappel"><summary>📘 Cours et exemples <small>afficher / masquer</small></summary><div class="rp">
 <h4>1. Types de périphériques</h4>
 <table class="t"><tr><th>Entrée</th><th>Sortie</th><th>Stockage</th><th>Communication</th></tr>
 <tr><td>clavier, souris, capteur</td><td>écran, imprimante</td><td>SSD, disque dur</td><td>carte réseau, Wi-Fi</td></tr></table>
@@ -439,49 +326,25 @@ html[data-lang="ar"] .exo.ar-only{direction:rtl;text-align:right}
 <h4>3. Interfaces d'E/S</h4>
 <p>Le CPU dialogue avec un <b>contrôleur d'E/S</b>, qui gère les détails électriques du périphérique et expose des registres standardisés (statut, commande, données). USB, PCIe et SATA en sont des exemples.</p>
 </div></details>
-    <details class="rappel ar-only" dir="rtl"><summary>📘 الدرس والأمثلة <small>بان / خبّي</small></summary><div class="rp">
-<h4>1. أنواع الملحقات</h4>
-<table class="t"><tr><th>الدخل</th><th>الخرج</th><th>التخزين</th><th>التواصل</th></tr>
-<tr><td>كيبورد، فأرة، حساس</td><td>شاشة، طابعة</td><td>SSD، قرص صلب</td><td>كارت الشبكة، Wi-Fi</td></tr></table>
-<h4>2. طرق التواصل</h4>
-<p><b>Polling</b>: CPU كيسقسي الملحق بانتظام. <b>الانقطاع (Interruption)</b>: الملحق هو اللي كيخبر بلي واجد. <b>DMA</b>: متحكم خاص كينقل المعطيات مباشرة للذاكرة، بلا ما يزعج CPU فكل بايت.</p>
-<h4>3. واجهات الدخل/الخرج</h4>
-<p>CPU كيهضر مع <b>متحكم دخل/خرج</b>، اللي كيدبر التفاصيل الكهربائية ديال الملحق وكيعرض سجلات معيارية (حالة، أمر، معطيات). USB، PCIe و SATA أمثلة على هاد الشي.</p>
-</div></details>
-    <h3 class="fr-only" style="font:600 15px var(--body);margin:0 0 10px">Comparateur de méthodes</h3>
-    <h3 class="ar-only" dir="rtl" style="font:600 15px var(--body);margin:0 0 10px">مقارنة الطرق</h3>
-    <div class="pick-row fr-only" id="io-pick">
+    <h3 style="font:600 15px var(--body);margin:0 0 10px">Comparateur de méthodes</h3>
+    <div class="pick-row" id="io-pick">
       <button data-k="polling" class="sel">Scrutation (polling)</button>
       <button data-k="interrupt">Interruption</button>
       <button data-k="dma">Accès direct mémoire (DMA)</button>
     </div>
-    <div class="pick-row ar-only" id="io-pick-ar" dir="rtl">
-      <button data-k="polling" class="sel">الاستجواب (polling)</button>
-      <button data-k="interrupt">الانقطاع</button>
-      <button data-k="dma">الوصول المباشر للذاكرة (DMA)</button>
-    </div>
-    <div class="steps fr-only" id="io-out"></div>
-    <div class="steps ar-only" id="io-out-ar" dir="rtl"></div>
+    <div class="steps" id="io-out"></div>
   </section>
 
   <!-- 7. Exercices -->
   <section class="tool" id="exo">
-    <h2 class="fr-only">Exercices corrigés</h2><h2 class="ar-only" dir="rtl">تمارين محلولة</h2>
-    <p class="sub fr-only">Un nouvel énoncé à chaque clic, sur l'ensemble des six chapitres ; la correction reprend la méthode du cours.</p>
-    <p class="sub ar-only" dir="rtl">سؤال جديد فكل ضغطة، على جميع الفصول الستة؛ التصحيح كيتبع نفس طريقة الدرس.</p>
-    <div class="scorebar fr-only">
+    <h2>Exercices corrigés</h2><p class="sub">Un nouvel énoncé à chaque clic, sur l'ensemble des six chapitres ; la correction reprend la méthode du cours.</p>
+    <div class="scorebar">
       <div><small>Réussis</small><b id="sc-ok">0</b></div>
       <div><small>Tentés</small><b id="sc-tot">0</b></div>
       <div><small>Série en cours</small><b id="sc-st">0</b></div>
       <div><small>Taux de réussite</small><b id="sc-pc">–</b><div class="nxm"><i id="sc-bar"></i></div></div>
     </div>
-    <div class="scorebar ar-only" dir="rtl">
-      <div><small>ناجحة</small><b id="sc-ok-ar">0</b></div>
-      <div><small>محاولة</small><b id="sc-tot-ar">0</b></div>
-      <div><small>السلسلة الحالية</small><b id="sc-st-ar">0</b></div>
-      <div><small>نسبة النجاح</small><b id="sc-pc-ar">–</b><div class="nxm"><i id="sc-bar-ar"></i></div></div>
-    </div>
-    <div class="exo fr-only">
+    <div class="exo">
       <div class="row" style="justify-content:space-between">
         <label>Type d'exercice<select id="ex-type">
           <option value="mix" selected>Au hasard</option>
@@ -499,37 +362,13 @@ html[data-lang="ar"] .exo.ar-only{direction:rtl;text-align:right}
       <div class="row"><label>Votre réponse<input id="ex-ans" class="wide" autocomplete="off" placeholder="tapez puis Entrée"></label><button class="btn" id="ex-check" type="button">Vérifier</button><button class="btn ghost" id="ex-sol" type="button">Voir la correction</button></div>
       <div id="ex-fb"></div>
     </div>
-    <div class="exo ar-only" dir="rtl">
-      <div class="row" style="justify-content:space-between">
-        <label>نوع التمرين<select id="ex-type-ar">
-          <option value="mix" selected>عشوائي</option>
-          <option value="classe">صنّف نظام</option>
-          <option value="c2">متمم 2 (8 بيتات)</option>
-          <option value="bus">عناوين الذاكرة (بص بـ n بيت)</option>
-          <option value="pagin">تقسيم لصفحات (صفحة + إزاحة)</option>
-          <option value="cycle">دورة fetch-decode-execute</option>
-          <option value="io">اختر طريقة الدخل/الخرج</option>
-        </select></label>
-        <button class="btn ghost" id="ex-new-ar" type="button">↻ تمرين جديد</button>
-      </div>
-      <span class="qtag" id="ex-tag-ar"></span>
-      <div class="q" id="ex-q-ar"></div>
-      <div class="row"><label>الجواب ديالك<input id="ex-ans-ar" class="wide" autocomplete="off" placeholder="كتب من بعد Entrée"></label><button class="btn" id="ex-check-ar" type="button">تحقق</button><button class="btn ghost" id="ex-sol-ar" type="button">شوف التصحيح</button></div>
-      <div id="ex-fb-ar"></div>
-    </div>
   </section>
-  <p class="foot-note fr-only"><span>💡</span><span><b>Astuce :</b> cliquez sur une carte de résultat pour copier sa valeur. Architecture des ordinateurs fonctionne aussi sur téléphone.</span></p>
-  <p class="foot-note ar-only" dir="rtl"><span>💡</span><span><b>نصيحة:</b> ضغط على بطاقة النتيجة باش تنسخ القيمة ديالها. البرنامج خدام ماشي غير فالكمبيوتر، خدام حتى فالتيليفون.</span></p>
+  <p class="foot-note"><span>💡</span><span><b>Astuce :</b> cliquez sur une carte de résultat pour copier sa valeur. Architecture des ordinateurs fonctionne aussi sur téléphone.</span></p>
 </main>
-<footer><div class="wrap"><span class="fr-only">Architecture des ordinateurs – logiciel didactique · Pr. Mounir Hanine · Université Moulay Ismaïl</span><span class="ar-only" dir="rtl">معمارية الحاسوب – برنامج تعليمي · الأستاذ منير حنين · جامعة مولاي إسماعيل</span><span class="yr" id="copyr"></span></div></footer>
+<footer><div class="wrap"><span>Architecture des ordinateurs – logiciel didactique · Pr. Mounir Hanine · Université Moulay Ismaïl</span><span class="yr" id="copyr"></span></div></footer>
 <script>
 const $=id=>document.getElementById(id);
 $('copyr').textContent='© '+new Date().getFullYear()+' Mounir Hanine';
-let LANG='fr';
-function setLang(l){LANG=l;document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=(l==='ar'?'ar':'fr');
-  $('lang-fr').classList.toggle('on',l==='fr');$('lang-ar').classList.toggle('on',l==='ar');
-  conv();c2();ascii();pagin();}
-$('lang-fr').onclick=()=>setLang('fr');$('lang-ar').onclick=()=>setLang('ar');
 document.querySelectorAll('.picker button').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('.picker button').forEach(x=>x.setAttribute('aria-selected',x===b));
   document.querySelectorAll('.tool').forEach(s=>s.classList.toggle('on',s.id===b.dataset.t));});
@@ -548,55 +387,40 @@ mem:"Mémoire centrale : stocke à la fois le programme (instructions) et les do
 in:"Unité d'entrée : introduit des données ou des instructions dans le système (clavier, capteur, réseau…).",
 out:"Unité de sortie : restitue les résultats du traitement (écran, imprimante, réseau…)."};
 document.querySelectorAll('.vn-box').forEach(g=>g.addEventListener('click',()=>{$('vn-info').innerHTML='<p>'+VN[g.dataset.k]+'</p>';}));
-const VN_AR={cpu:"الوحدة المركزية (CPU): كتنفذ التعليمات. فيها UAL (الحسابات)، UC (القيادة) والسجلات (تخزين سريع).",
-mem:"الذاكرة المركزية: كتخزن فنفس الوقت البرنامج (التعليمات) والمعطيات، بنفس الشكل الثنائي — المبدأ الأساسي ديال Von Neumann.",
-in:"وحدة الدخل: كتدخل معطيات أو تعليمات للنظام (كيبورد، حساس، شبكة…).",
-out:"وحدة الخرج: كترجع نتائج المعالجة (شاشة، طابعة، شبكة…)."};
-document.querySelectorAll('.vn-box').forEach(g=>g.addEventListener('click',()=>{const e=$('vn-info-ar');if(e)e.innerHTML='<p>'+VN_AR[g.dataset.k]+'</p>';}));
 
 /* ---------- 2. Représentation ---------- */
 function conv(){
-  const ar=LANG==='ar';
   const s=$('cv-val').value.trim();const n=parseInt(s,10);
   if(s===''){$('cv-out').innerHTML='';return;}
-  if(isNaN(n)||n<0||n>4294967295){$('cv-out').innerHTML=ar?'<p class="err" dir="rtl">دخل عدد عشري موجب (الأقصى 2³² − 1).</p>':'<p class="err">Saisissez un entier décimal positif (maximum 2³² − 1).</p>';return;}
-  let html=ar?`<div class="res4" dir="rtl"><div><small>عشري</small><b>${n}</b></div><div><small>ثنائي</small><b>${grp(n.toString(2))}</b></div><div><small>ثماني</small><b>${n.toString(8)}</b></div><div><small>سادس عشري</small><b>${n.toString(16).toUpperCase()}</b></div></div>
-  <div class="steps" dir="rtl"><h3>الطريقة: قسمات متتالية على 2</h3>`
-  :`<div class="res4"><div><small>Décimal</small><b>${n}</b></div><div><small>Binaire</small><b>${grp(n.toString(2))}</b></div><div><small>Octal</small><b>${n.toString(8)}</b></div><div><small>Hexadécimal</small><b>${n.toString(16).toUpperCase()}</b></div></div>
+  if(isNaN(n)||n<0||n>4294967295){$('cv-out').innerHTML='<p class="err">Saisissez un entier décimal positif (maximum 2³² − 1).</p>';return;}
+  let html=`<div class="res4"><div><small>Décimal</small><b>${n}</b></div><div><small>Binaire</small><b>${grp(n.toString(2))}</b></div><div><small>Octal</small><b>${n.toString(8)}</b></div><div><small>Hexadécimal</small><b>${n.toString(16).toUpperCase()}</b></div></div>
   <div class="steps"><h3>Méthode : divisions successives par 2</h3>`;
-  if(n===0){html+=ar?'<p>0 كيتكتب 0 فجميع القواعد.</p>':'<p>0 s\'écrit 0 dans toutes les bases.</p>';}
+  if(n===0){html+='<p>0 s\'écrit 0 dans toutes les bases.</p>';}
   else{let rows='',q=n;while(q>0){const r=q%2;rows+=`<tr><td>${q}</td><td>÷ 2</td><td>${Math.floor(q/2)}</td><td>${r}</td></tr>`;q=Math.floor(q/2);}
-    html+=ar?`<table class="t"><tr><th>المقسوم</th><th>المقسوم عليه</th><th>الخارج</th><th>الباقي</th></tr>${rows}</table><p>كنقراو الباقي <b>من تحت لفوق</b>: ${n} = <b class="mono">${n.toString(2)}</b>.</p>`
-    :`<table class="t"><tr><th>Dividende</th><th>Diviseur</th><th>Quotient</th><th>Reste</th></tr>${rows}</table><p>On lit les restes <b>de bas en haut</b> : ${n} = <b class="mono">${n.toString(2)}</b>.</p>`;}
+    html+=`<table class="t"><tr><th>Dividende</th><th>Diviseur</th><th>Quotient</th><th>Reste</th></tr>${rows}</table><p>On lit les restes <b>de bas en haut</b> : ${n} = <b class="mono">${n.toString(2)}</b>.</p>`;}
   const bin=pad(n.toString(2),Math.ceil(n.toString(2).length/4)*4||4),g=bin.match(/.{4}/g);
-  html+=ar?`<p>تجميع ب4 بيتات للسادس عشري: ${g.map(x=>`<span class="mono">${x}</span>=${parseInt(x,2).toString(16).toUpperCase()}`).join('، ')} ← <b class="mono">${n.toString(16).toUpperCase()}</b>.</p></div>`
-  :`<p>Regroupement par 4 bits pour l'hexadécimal : ${g.map(x=>`<span class="mono">${x}</span>=${parseInt(x,2).toString(16).toUpperCase()}`).join(', ')} → <b class="mono">${n.toString(16).toUpperCase()}</b>.</p></div>`;
+  html+=`<p>Regroupement par 4 bits pour l'hexadécimal : ${g.map(x=>`<span class="mono">${x}</span>=${parseInt(x,2).toString(16).toUpperCase()}`).join(', ')} → <b class="mono">${n.toString(16).toUpperCase()}</b>.</p></div>`;
   $('cv-out').innerHTML=html;}
 $('cv-val').addEventListener('input',conv);conv();
 document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{$('cv-val').value=b.dataset.v;conv();});
 
 function c2(){
-  const ar=LANG==='ar';
   const v=parseInt($('c2-val').value,10);
   if(isNaN(v)){$('c2-out').innerHTML='';return;}
-  if(v<-128||v>127){$('c2-out').innerHTML=ar?'<p class="err" dir="rtl">على 8 بيتات، كنمثلو الأعداد من −128 حتى 127.</p>':'<p class="err">Sur 8 bits, on représente les entiers de −128 à 127.</p>';return;}
+  if(v<-128||v>127){$('c2-out').innerHTML='<p class="err">Sur 8 bits, on représente les entiers de −128 à 127.</p>';return;}
   const code=((v%256)+256)%256,bin=pad(code.toString(2),8);
-  let h=ar?`<div class="res4" dir="rtl"><div><small>التمثيل (8 بيتات)</small><b>${bin}</b></div><div><small>سادس عشري</small><b>${code.toString(16).toUpperCase().padStart(2,'0')}</b></div></div><div class="steps" dir="rtl">`
-  :`<div class="res4"><div><small>Représentation (8 bits)</small><b>${bin}</b></div><div><small>Hexadécimal</small><b>${code.toString(16).toUpperCase().padStart(2,'0')}</b></div></div><div class="steps">`;
-  if(v>=0)h+=ar?`<h3>عدد موجب</h3><p>${v} كيتكتب مباشرة بالثنائي على 8 بيتات: <b class="mono">${bin}</b>. بيت الإشارة = 0: عدد موجب.</p>`
-  :`<h3>Entier positif</h3><p>${v} s'écrit directement en binaire sur 8 bits : <b class="mono">${bin}</b>. Bit de poids fort à 0 : nombre positif.</p>`;
+  let h=`<div class="res4"><div><small>Représentation (8 bits)</small><b>${bin}</b></div><div><small>Hexadécimal</small><b>${code.toString(16).toUpperCase().padStart(2,'0')}</b></div></div><div class="steps">`;
+  if(v>=0)h+=`<h3>Entier positif</h3><p>${v} s'écrit directement en binaire sur 8 bits : <b class="mono">${bin}</b>. Bit de poids fort à 0 : nombre positif.</p>`;
   else{const a=pad((-v).toString(2),8),inv=a.split('').map(x=>x==='0'?'1':'0').join('');
-    h+=ar?`<h3>عدد سالب: ثلاث خطوات</h3><ol><li>القيمة المطلقة ${-v} على 8 بيتات: <span class="mono">${a}</span></li><li>القلب (متمم 1): <span class="mono">${inv}</span></li><li>زيادة 1: <span class="mono">${inv} + 1 = <b>${bin}</b></span></li></ol><p>التحقق: 256 − ${-v} = ${code}.</p>`
-    :`<h3>Entier négatif : trois étapes</h3><ol><li>Valeur absolue ${-v} sur 8 bits : <span class="mono">${a}</span></li><li>Inversion (complément à 1) : <span class="mono">${inv}</span></li><li>Ajout de 1 : <span class="mono">${inv} + 1 = <b>${bin}</b></span></li></ol><p>Vérification : 256 − ${-v} = ${code}.</p>`;}
+    h+=`<h3>Entier négatif : trois étapes</h3><ol><li>Valeur absolue ${-v} sur 8 bits : <span class="mono">${a}</span></li><li>Inversion (complément à 1) : <span class="mono">${inv}</span></li><li>Ajout de 1 : <span class="mono">${inv} + 1 = <b>${bin}</b></span></li></ol><p>Vérification : 256 − ${-v} = ${code}.</p>`;}
   $('c2-out').innerHTML=h+'</div>';}
 $('c2-val').addEventListener('input',c2);c2();
 document.querySelectorAll('[data-c2]').forEach(b=>b.onclick=()=>{$('c2-val').value=b.dataset.c2;c2();});
 
-function ascii(){const ar=LANG==='ar';const s=$('as-val').value;if(!s){$('as-out').innerHTML='';return;}
+function ascii(){const s=$('as-val').value;if(!s){$('as-out').innerHTML='';return;}
   const rows=[...s].slice(0,30).map(ch=>{const c=ch.charCodeAt(0),bad=c>127;
-    return `<tr><td>${ch===' '?(ar?'(مسافة)':'(espace)'):ch.replace(/[<>&]/g,'')}</td><td>${c}</td><td>${c.toString(16).toUpperCase()}</td><td>${bad?'—':pad(c.toString(2),8)}</td></tr>`}).join('');
-  $('as-out').innerHTML=ar?`<table class="t" dir="rtl"><tr><th>الحرف</th><th>عشري</th><th>سادس عشري</th><th>ثنائي</th></tr>${rows}</table>`
-  :`<table class="t"><tr><th>Caractère</th><th>Décimal</th><th>Hexa</th><th>Binaire</th></tr>${rows}</table>`;}
+    return `<tr><td>${ch===' '?'(espace)':ch.replace(/[<>&]/g,'')}</td><td>${c}</td><td>${c.toString(16).toUpperCase()}</td><td>${bad?'—':pad(c.toString(2),8)}</td></tr>`}).join('');
+  $('as-out').innerHTML=`<table class="t"><tr><th>Caractère</th><th>Décimal</th><th>Hexa</th><th>Binaire</th></tr>${rows}</table>`;}
 $('as-val').addEventListener('input',ascii);ascii();
 
 /* ---------- 3. Bus ---------- */
@@ -605,11 +429,6 @@ donnees:"Bus de données : bidirectionnel, transporte la donnée effectivement l
 controle:"Bus de contrôle : transporte les signaux de synchronisation (lecture/écriture, horloge, interruptions)."};
 document.querySelectorAll('#bus-pick button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#bus-pick button').forEach(x=>x.classList.toggle('sel',x===b));$('bus-out').innerHTML='<p>'+BUS[b.dataset.k]+'</p>';});
 $('bus-out').innerHTML='<p>'+BUS.adresse+'</p>';
-const BUS_AR={adresse:"بص العناوين: فاتجاه وحد، كينقل عنوان الخانة ديال الذاكرة أو الملحق المقصود. العرض ديالو (n بيت) كيحدد 2ⁿ عنوان ممكن.",
-donnees:"بص المعطيات: فاتجاهين، كينقل القيمة اللي تقرات أو تكتبت فعلا. العرض ديالو كيأثر على السرعة.",
-controle:"بص التحكم: كينقل إشارات التزامن (قراءة/كتابة، الساعة، الانقطاعات)."};
-if($('bus-pick-ar')){document.querySelectorAll('#bus-pick-ar button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#bus-pick-ar button').forEach(x=>x.classList.toggle('sel',x===b));$('bus-out-ar').innerHTML='<p>'+BUS_AR[b.dataset.k]+'</p>';});
-$('bus-out-ar').innerHTML='<p>'+BUS_AR.adresse+'</p>';}
 
 /* ---------- 4. Mémoire ---------- */
 const MEM=[{n:"Registres",t:"~1 Ko · < 1 ns",d:"Les plus rapides, intégrés au CPU. Stockent les opérandes en cours d'utilisation par l'UAL."},
@@ -619,21 +438,12 @@ const MEM=[{n:"Registres",t:"~1 Ko · < 1 ns",d:"Les plus rapides, intégrés au
 {n:"Mémoire secondaire (SSD/HDD)",t:"To · µs à ms",d:"Stockage de masse non volatile, plus lent mais bien plus grand que la RAM."}];
 $('mem-list').innerHTML=MEM.map((m,i)=>`<div class="mem-row" data-i="${i}"><b>${i+1}. ${m.n}</b><span>${m.t}</span></div>`).join('');
 document.querySelectorAll('.mem-row').forEach(r=>r.onclick=()=>{$('mem-out').innerHTML='<p>'+MEM[+r.dataset.i].d+'</p>';});
-const MEM_AR=[{n:"السجلات (Registres)",t:"~1 كيلوبايت · < 1 ns",d:"الأسرع، مدمجين فـ CPU. كيخزنو المعاملات اللي كتخدم عليهم UAL دابا."},
-{n:"الكاش (L1/L2/L3)",t:"كيلوبايت لميغابايت · شي ns",d:"نسخة من المعطيات/التعليمات الأكثر استعمال، باش نقللو من الوصول لـ RAM."},
-{n:"الذاكرة الحية (RAM)",t:"غيغابايت · عشرات ns",d:"كتخزن البرنامج الحالي والمعطيات ديالو. متطايرة."},
-{n:"ROM",t:"ميغابايت · قراءة فقط",d:"ذاكرة غير متطايرة فيها firmware/BIOS ديال البداية."},
-{n:"الذاكرة الثانوية (SSD/HDD)",t:"تيرابايت · µs لـ ms",d:"تخزين كبير غير متطاير، أبطأ ولكن أكبر بزاف من RAM."}];
-if($('mem-list-ar')){$('mem-list-ar').innerHTML=MEM_AR.map((m,i)=>`<div class="mem-row" data-i="${i}" dir="rtl"><b>${i+1}. ${m.n}</b><span>${m.t}</span></div>`).join('');
-document.querySelectorAll('#mem-list-ar .mem-row').forEach(r=>r.onclick=()=>{$('mem-out-ar').innerHTML='<p dir="rtl">'+MEM_AR[+r.dataset.i].d+'</p>';});}
 
 function pagin(){
-  const ar=LANG==='ar';
   const a=parseInt($('pg-addr').value,10),sz=+$('pg-size').value;
-  if(isNaN(a)||a<0){$('pg-out').innerHTML=ar?'<p class="err" dir="rtl">دخل عنوان عشري موجب.</p>':'<p class="err">Saisissez une adresse décimale positive.</p>';return;}
+  if(isNaN(a)||a<0){$('pg-out').innerHTML='<p class="err">Saisissez une adresse décimale positive.</p>';return;}
   const p=Math.floor(a/sz),off=a-p*sz;
-  $('pg-out').innerHTML=ar?`<div dir="rtl"><h3>الحساب</h3><p>رقم الصفحة = الجزء الصحيح ديال ${a} / ${sz} = <b>${p}</b> (حيت ${p}×${sz} = ${p*sz} ≤ ${a} &lt; ${(p+1)*sz})</p><p>الإزاحة (offset) = ${a} − ${p*sz} = <b>${off}</b></p><p>← العنوان ${a} كاين فـ <b>الصفحة رقم ${p}</b>، فالإزاحة <b>${off}</b>.</p></div>`
-  :`<h3>Calcul</h3><p>Numéro de page = partie entière de ${a} / ${sz} = <b>${p}</b> (car ${p}×${sz} = ${p*sz} ≤ ${a} &lt; ${(p+1)*sz})</p><p>Déplacement (offset) = ${a} − ${p*sz} = <b>${off}</b></p><p>→ L'adresse ${a} se situe dans la <b>page n°${p}</b>, à l'offset <b>${off}</b>.</p>`;}
+  $('pg-out').innerHTML=`<h3>Calcul</h3><p>Numéro de page = partie entière de ${a} / ${sz} = <b>${p}</b> (car ${p}×${sz} = ${p*sz} ≤ ${a} &lt; ${(p+1)*sz})</p><p>Déplacement (offset) = ${a} − ${p*sz} = <b>${off}</b></p><p>→ L'adresse ${a} se situe dans la <b>page n°${p}</b>, à l'offset <b>${off}</b>.</p>`;}
 ['pg-addr','pg-size'].forEach(i=>$(i).addEventListener('input',pagin));pagin();
 
 /* ---------- 5. Cycle + pipeline ---------- */
@@ -645,18 +455,9 @@ function cyStep(){if(cyI>=PROG.length){cyReset();return;}const p=PROG[cyI];$('cy
 function cyReset(){cyI=0;cyS=0;$('cy-out').innerHTML='<p>Cliquez sur « Etape suivante » pour dérouler le cycle fetch-decode-execute.</p>';$('cy-count').textContent='Instruction 1 / 3';}
 $('cy-next').onclick=cyStep;$('cy-reset').onclick=cyReset;
 
-const PROG_AR=[{name:"ADD R1,R2",steps:["Fetch: CPU كيقرا التعليمة ADD R1,R2 فالعنوان اللي مؤشر عليه PC.","Decode: UC كيتعرف على العملية ADD والسجلات R1، R2.","Execute: UAL كيزيد R1 و R2، النتيجة فـ R1. PC كيتقدم."]},
-{name:"STORE R1,[100]",steps:["Fetch: قراءة التعليمة STORE R1,[100].","Decode: كتابة فالذاكرة فالعنوان 100 من R1.","Execute: القيمة ديال R1 كتتكتب فالعنوان 100. PC كيتقدم."]},
-{name:"JUMP 0",steps:["Fetch: قراءة التعليمة JUMP 0.","Decode: قفزة بلا شرط للعنوان 0.","Execute: PC كيتفرض = 0."]}];
-let cyI_ar=0,cyS_ar=0;
-function cyStepAr(){if(!$('cy-out-ar'))return;if(cyI_ar>=PROG_AR.length){cyResetAr();return;}const p=PROG_AR[cyI_ar];$('cy-out-ar').innerHTML=`<p><b>${p.name}</b></p><p>${p.steps[cyS_ar]}</p>`;$('cy-count-ar').textContent=`التعليمة ${cyI_ar+1} / ${PROG_AR.length} — الخطوة ${cyS_ar+1}/3`;cyS_ar++;if(cyS_ar>=3){cyS_ar=0;cyI_ar++;}}
-function cyResetAr(){cyI_ar=0;cyS_ar=0;$('cy-out-ar').innerHTML='<p>ضغط على «الخطوة اللي بعدها» باش تتبع دورة fetch-decode-execute.</p>';$('cy-count-ar').textContent='التعليمة 1 / 3';}
-if($('cy-next-ar')){$('cy-next-ar').onclick=cyStepAr;$('cy-reset-ar').onclick=cyResetAr;}
-
 let pipeC=0;function buildPipe(){const g=$('pipe-grid');g.innerHTML='';for(let i=0;i<5;i++)for(let s=0;s<5;s++){const c=document.createElement('div');c.className='pipe-cell';c.id=`pc_${i}_${s}`;g.appendChild(c);}renderPipe();}
 function renderPipe(){for(let i=0;i<5;i++)for(let s=0;s<5;s++){const c=$(`pc_${i}_${s}`);if(!c)continue;const a=pipeC-i;if(a===s){c.classList.add('active');c.textContent='I'+(i+1);}else{c.classList.remove('active');c.textContent='';}}}
 $('pipe-next').onclick=()=>{pipeC++;if(pipeC>9)pipeC=0;renderPipe();};$('pipe-reset').onclick=()=>{pipeC=0;renderPipe();};
-if($('pipe-next-ar')){$('pipe-next-ar').onclick=()=>{pipeC++;if(pipeC>9)pipeC=0;renderPipe();};$('pipe-reset-ar').onclick=()=>{pipeC=0;renderPipe();};}
 buildPipe();
 
 /* ---------- 6. E/S ---------- */
@@ -665,11 +466,6 @@ interrupt:"Interruption : le périphérique signale lui-même au CPU qu'il est p
 dma:"Accès direct mémoire (DMA) : un contrôleur dédié transfère les données directement entre périphérique et mémoire, sans solliciter le CPU à chaque octet — idéal pour les gros volumes."};
 document.querySelectorAll('#io-pick button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#io-pick button').forEach(x=>x.classList.toggle('sel',x===b));$('io-out').innerHTML='<p>'+IO[b.dataset.k]+'</p>';});
 $('io-out').innerHTML='<p>'+IO.polling+'</p>';
-const IO_AR={polling:"الاستجواب (polling): CPU كيسقسي الملحق بانتظام. بسيط، ولكن كيضيع وقت ديال CPU فالانتظار.",
-interrupt:"الانقطاع: الملحق هو اللي كيخبر CPU بلي واجد. CPU يقدر يدير حاجة أخرى فهاد الوقت.",
-dma:"الوصول المباشر للذاكرة (DMA): متحكم خاص كينقل المعطيات مباشرة بين الملحق والذاكرة، بلا ما يزعج CPU فكل بايت — مثالي للأحجام الكبيرة."};
-if($('io-pick-ar')){document.querySelectorAll('#io-pick-ar button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#io-pick-ar button').forEach(x=>x.classList.toggle('sel',x===b));$('io-out-ar').innerHTML='<p>'+IO_AR[b.dataset.k]+'</p>';});
-$('io-out-ar').innerHTML='<p>'+IO_AR.polling+'</p>';}
 
 /* ---------- 7. Exercices ---------- */
 let cur=null,ok=0,tot=0,streak=0,answered=false;const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
@@ -699,35 +495,6 @@ function upd(){$('sc-ok').textContent=ok;$('sc-tot').textContent=tot;$('sc-st').
 $('ex-check').onclick=check;$('ex-sol').onclick=sol;$('ex-new').onclick=nouvel;
 $('ex-ans').addEventListener('keydown',e=>{if(e.key==='Enter')check();});
 nouvel();
-
-/* ---------- 7bis. Exercices (darija) ---------- */
-if($('ex-new-ar')){
-let curA=null,okA=0,totA=0,streakA=0,answeredA=false;
-const SYS_AR=[["موزع آلي للدراهم","نظام مدمج"],["كونسول ديال اللعب","حاسوب شخصي خاص"],["كلوستر ديال حساب الطقس","حاسوب عملاق"],["ساعة ذكية","نظام مدمج / جهاز متنقل"],["روتر Wi-Fi ديال الدار","نظام مدمج"],["خادوم ويب ديال شركة","خادوم (serveur)"]];
-const TAG_AR={classe:'التصنيف',c2:'متمم 2',bus:'عنونة الذاكرة',pagin:'التقسيم لصفحات',cycle:'دورة fetch-decode-execute',io:'طرق الدخل/الخرج'};
-function nouvelAr(){
-  let t=$('ex-type-ar').value;if(t==='mix')t=['classe','c2','bus','pagin','cycle','io'][R(0,5)];
-  let q,a,sol;
-  if(t==='classe'){const s=SYS_AR[R(0,SYS_AR.length-1)];q=`فأي صنف كاين: «${s[0]}» ؟`;a=s[1];sol=`<p>الجواب: <b>${s[1]}</b>. ${s[0]} عندو وظيفة محددة وخاصة، وهاد الشي هو اللي كيميز هاد الصنف.</p>`;}
-  if(t==='c2'){const v=-R(1,120);const code=((v%256)+256)%256,bin=pad(code.toString(2),8);q=`أعطي تمثيل ${v} بمتمم 2 على 8 بيتات.`;a=bin;
-    const ab=pad((-v).toString(2),8),inv=ab.split('').map(x=>x==='0'?'1':'0').join('');sol=`<p>|${v}| = ${-v} = <span class="mono">${ab}</span> ← القلب: <span class="mono">${inv}</span> ← +1: <b class="mono">${bin}</b></p>`;}
-  if(t==='bus'){const n=[8,10,12,16,20,24][R(0,5)];q=`بص العناوين عندو ${n} بيت. شحال ديال الخانات المختلفة فالذاكرة يقدر يعنون (العدد، ماشي البايتات)؟`;a=String(2**n);sol=`<p>بـ n بيت، كنرمزو 2ⁿ عنوان. 2<sup>${n}</sup> = <b>${2**n}</b> خانة قابلة للعنونة.</p>`;}
-  if(t==='pagin'){const sz=[1024,4096][R(0,1)],a1=R(sz,sz*20);const p=Math.floor(a1/sz),off=a1-p*sz;q=`صفحات ديال ${sz} بايت. العنوان الافتراضي ${a1} كاين فأي صفحة (عطي غير الرقم) ؟`;a=String(p);
-    sol=`<p>رقم الصفحة = الجزء الصحيح ديال ${a1} / ${sz} = <b>${p}</b>. الإزاحة = ${a1} − ${p*sz} = ${off}.</p>`;}
-  if(t==='cycle'){const order=['Fetch','Decode','Execute'];const shuffled=melange(order);q=`رتب هاد المراحل الثلاثة اللي معطيين بالعكس: ${shuffled.join('، ')}. (جاوب مثلا Fetch,Decode,Execute)`;a='Fetch,Decode,Execute';
-    sol=`<p>الترتيب ديما هو: <b>Fetch</b> (القراءة)، <b>Decode</b> (التفسير)، <b>Execute</b> (التنفيذ).</p>`;}
-  if(t==='io'){const cas=[["التسنى على ضغطة فالكيبورد","انقطاع"],["نقل فيشي كبير من SSD لـ RAM","dma"],["متحكم بسيط بلا خط انقطاع كيتحقق من حساس","استجواب (polling)"]];const c=cas[R(0,2)];
-    q=`أشنو هي طريقة الدخل/الخرج المناسبة لـ: «${c[0]}» ؟ (polling / interruption / dma)`;a=c[1];sol=`<p>الجواب: <b>${c[1]}</b>.</p>`;}
-  curA={a,sol,t};answeredA=false;$('ex-q-ar').innerHTML=q;$('ex-ans-ar').value='';$('ex-fb-ar').innerHTML='';$('ex-tag-ar').textContent=TAG_AR[t];$('ex-ans-ar').focus();}
-function checkAr(){if(!curA)return;const v=norm($('ex-ans-ar').value);if(!v)return;const good=v===norm(curA.a);
-  if(!answeredA){totA++;if(good)okA++;streakA=good?streakA+1:0;answeredA=true;}
-  $('ex-fb-ar').innerHTML=good?`<p class="ok fb-ok" dir="rtl">✔ جواب صحيح: ${curA.a}</p>`:`<p class="err" dir="rtl">✘ جواب خاطئ. الجواب الصحيح هو: ${curA.a}.</p><div class="steps" dir="rtl">${curA.sol}</div>`;updAr();}
-function solAr(){if(!curA)return;if(!answeredA){totA++;streakA=0;answeredA=true;}$('ex-fb-ar').innerHTML=`<p dir="rtl">الجواب: <b>${curA.a}</b></p><div class="steps" dir="rtl">${curA.sol}</div>`;updAr();}
-function updAr(){$('sc-ok-ar').textContent=okA;$('sc-tot-ar').textContent=totA;$('sc-st-ar').textContent=streakA;const p=totA?Math.round(100*okA/totA):0;$('sc-pc-ar').textContent=totA?p+' %':'–';$('sc-bar-ar').style.width=p+'%';}
-$('ex-check-ar').onclick=checkAr;$('ex-sol-ar').onclick=solAr;$('ex-new-ar').onclick=nouvelAr;
-$('ex-ans-ar').addEventListener('keydown',e=>{if(e.key==='Enter')checkAr();});
-nouvelAr();
-}
 
 document.addEventListener('click',e=>{const d=e.target.closest('.res4 div');if(!d)return;const t=d.querySelector('b').textContent;
   navigator.clipboard&&navigator.clipboard.writeText(t).catch(()=>{});d.classList.add('copied');setTimeout(()=>d.classList.remove('copied'),1200);});
