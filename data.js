@@ -5,7 +5,7 @@
 
 const SITE = {
   annee:   "Année universitaire 2026 – 2027",
-  maj:     "04/12/2026",
+  maj:     "22/12/2026",
   email:   "m.hanine@umi.ac.ma",
   lieu:    "Département Sciences appliquées et technologies numériques.",
   permanence: "Permanence : sur rendez-vous par e-mail."
@@ -17,6 +17,7 @@ const RUBRIQUES = ["Cours", "Diapositives", "Travaux pratiques corrigés", "Etud
 /* Les annonces : la plus récente en premier.
    lien (facultatif) : page ouverte quand on clique sur l'annonce. */
 const ANNONCES = [
+  { jour:"22", mois:"déc", lien:"architecture.html", titre:"Nouveau : Architecture des ordinateurs", texte:"Le logiciel du module pour la Licence Digitalisation (S1) : systèmes informatiques, Von Neumann, représentation de l'information, bus, mémoire, cycle fetch-decode-execute, pipeline et E/S, avec exercices corrigés." },
   { jour:"4", mois:"déc", lien:"tableur-avance.html", titre:"Nouveau : Tableur avancé, le livre à feuilleter", texte:"Le support du module Tableur avancé et outils d'aide à la décision (Licence d'Excellence IAG, S5) à feuilleter en ligne, avec sommaire, recherche et téléchargement en PDF." },
   { jour:"29", mois:"nov", lien:"algebre.html", titre:"Nouveau : Algèbre", texte:"Le logiciel du cours d'algèbre pour la Licence Digitalisation (S1) : cours en 9 chapitres, exercices corrigés, outils de calcul interactifs et QCM, directement dans le navigateur." },
   { jour:"20", mois:"nov", lien:"recherche-operationnelle.html", titre:"Nouveau : Recherche Opérationnelle et Optimisation", texte:"Le logiciel du module pour la Licence Digitalisation (S3) : cours, TD corrigés, TP interactifs (simplexe pas à pas, dualité, gradient, KKT, graphes et flots) et quiz, directement dans le navigateur." },
